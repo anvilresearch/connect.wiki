@@ -46,3 +46,4 @@
 * [Roles vs. Groups](http://profsandhu.com/workshop/role-group.pdf), Ravi Sandhu
 * [Role Based Access Control Models](http://profsandhu.com/journals/computer/i94rbac(org).pdf) Ravi S. Sandhu, Edward J. Coyne, Hal L. Feinstein, Charles E. Youman
 * [dRBAC: Distributed Role-based Access Control for Dynamic Coalition Environments](http://www.cs.nyu.edu/vijayk/papers/drbac-icdcs02.pdf)
+* [Cassandra: Distributed Access Control Policies with Tunable Expressiveness](http://research.microsoft.com/pubs/76082/becker04cassandra-policy2004.pdf)
