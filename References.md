@@ -47,3 +47,4 @@
 * [Role Based Access Control Models](http://profsandhu.com/journals/computer/i94rbac(org).pdf) Ravi S. Sandhu, Edward J. Coyne, Hal L. Feinstein, Charles E. Youman
 * [dRBAC: Distributed Role-based Access Control for Dynamic Coalition Environments](http://www.cs.nyu.edu/vijayk/papers/drbac-icdcs02.pdf)
 * [Cassandra: Distributed Access Control Policies with Tunable Expressiveness](http://research.microsoft.com/pubs/76082/becker04cassandra-policy2004.pdf)
+* [Role-based access control and single sign-on for Web services](http://liu.diva-portal.org/smash/record.jsf?pid=diva2:17631), Falkcrona, Jerry (Linköping University, Department of Electrical Engineering)
