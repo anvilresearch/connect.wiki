@@ -30,6 +30,7 @@
 ### Cryptography
 
 * [Handbook of Applied Cryptography](http://cacr.uwaterloo.ca/hac/)
+* [An Introduction to the OpenSSL command line tool](http://users.dcc.uchile.cl/~pcamacho/tutorial/crypto/openssl/openssl_intro.html)
 * [The anatomy of a Firebase client-side session (Stack Overflow)](http://stackoverflow.com/questions/20436325/the-anatomy-of-a-firebase-client-side-session)
 * [Stanford Javascript Crypto Library](http://bitwiseshiftleft.github.io/sjcl/) [GitHub](https://github.com/bitwiseshiftleft/sjcl)
 * [Symmetric Cryptography in Javascript (pdf)](http://bitwiseshiftleft.github.io/sjcl/acsac.pdf)
