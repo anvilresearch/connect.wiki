@@ -48,3 +48,4 @@
 * [dRBAC: Distributed Role-based Access Control for Dynamic Coalition Environments](http://www.cs.nyu.edu/vijayk/papers/drbac-icdcs02.pdf)
 * [Cassandra: Distributed Access Control Policies with Tunable Expressiveness](http://research.microsoft.com/pubs/76082/becker04cassandra-policy2004.pdf)
 * [Role-based access control and single sign-on for Web services](http://liu.diva-portal.org/smash/record.jsf?pid=diva2:17631), Falkcrona, Jerry (Linköping University, Department of Electrical Engineering)
+* [Rule-based access control (IBM developerWorks)](http://www.ibm.com/developerworks/webservices/library/ws-soa-access/index.html)
