@@ -28,6 +28,15 @@
 ### Cryptography
 
 * [Handbook of Applied Cryptography](http://cacr.uwaterloo.ca/hac/)
+* [The anatomy of a Firebase client-side session (Stack Overflow)](http://stackoverflow.com/questions/20436325/the-anatomy-of-a-firebase-client-side-session)
+* [Stanford Javascript Crypto Library](http://bitwiseshiftleft.github.io/sjcl/) [GitHub](https://github.com/bitwiseshiftleft/sjcl)
+* [Symmetric Cryptography in Javascript (pdf)](http://bitwiseshiftleft.github.io/sjcl/acsac.pdf)
+* [crypto-js](https://code.google.com/p/crypto-js/)
+* [Understanding JavaScript Cryptography using Stanford Javascript Crypto Library](http://stackoverflow.com/questions/15219892/understanding-javascript-cryptography-using-stanford-javascript-crypto-library)
+* http://en.wikipedia.org/wiki/PBKDF2
+* [Javascript Cryptography Considered Harmful](http://www.matasano.com/articles/javascript-cryptography/)
+* [The Matasano Crypto Challenges](http://www.matasano.com/articles/crypto-challenges/)
+* [The Matasano Crypto Challenges (Pinboard)](https://blog.pinboard.in/2013/04/the_matasano_crypto_challenges/)
 
 ### Access Control Models
 
