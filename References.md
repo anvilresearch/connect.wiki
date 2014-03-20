@@ -13,6 +13,7 @@
 * [JSON Web Encryption (JWE)](http://tools.ietf.org/html/draft-ietf-jose-json-web-encryption-24)
 * [JSON Web Algorithms (JWA)](http://tools.ietf.org/html/draft-ietf-jose-json-web-algorithms-24)
 * [JSON Web Key (JWK)](http://tools.ietf.org/html/draft-ietf-jose-json-web-key-24)
+* [Using OAuth 2.0 for Server to Server Applications](https://developers.google.com/accounts/docs/OAuth2ServiceAccount)
 
 ### OAuth 2.0
 
