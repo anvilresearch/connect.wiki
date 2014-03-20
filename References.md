@@ -2,6 +2,8 @@
 
 * [OpenID Connect](http://openid.net/connect/)
 * [OpenID Connect Core 1.0](http://openid.net/specs/openid-connect-core-1_0.html)
+* [OpenID Connect Implicit Client Implementer's Guide 1.0](http://openid.net/specs/openid-connect-implicit-1_0.html)
+* [WebFinger](http://tools.ietf.org/html/rfc7033)
 * [Native Applications](http://openid.net/wg/napps/)
 
 ### JSON Web Tokens
