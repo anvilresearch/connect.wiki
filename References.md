@@ -5,6 +5,7 @@
 * [OpenID Connect Implicit Client Implementer's Guide 1.0](http://openid.net/specs/openid-connect-implicit-1_0.html)
 * [WebFinger](http://tools.ietf.org/html/rfc7033)
 * [Native Applications](http://openid.net/wg/napps/)
+* [OpenID Connect is Here](https://www.tbray.org/ongoing/When/201x/2014/03/01/OpenID-Connect), Tim Bray
 
 ### JSON Web Tokens
 
