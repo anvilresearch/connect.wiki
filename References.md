@@ -1,0 +1,48 @@
+### OpenID Connect
+
+* [OpenID Connect](http://openid.net/connect/)
+* [OpenID Connect Core 1.0](http://openid.net/specs/openid-connect-core-1_0.html)
+* [Native Applications](http://openid.net/wg/napps/)
+
+### JSON Web Tokens
+
+* [JSON Web Token (JWT)](http://tools.ietf.org/html/draft-ietf-oauth-json-web-token-19)
+* [JSON Web Signature (JWS)](http://tools.ietf.org/html/draft-ietf-jose-json-web-signature-24)
+* [JSON Web Encryption (JWE)](http://tools.ietf.org/html/draft-ietf-jose-json-web-encryption-24)
+* [JSON Web Algorithms (JWA)](http://tools.ietf.org/html/draft-ietf-jose-json-web-algorithms-24)
+* [JSON Web Key (JWK)](http://tools.ietf.org/html/draft-ietf-jose-json-web-key-24)
+
+### OAuth 2.0
+
+* [The OAuth 2.0 Authorization Framework](http://tools.ietf.org/html/rfc6749)
+* [The OAuth 2.0 Authorization Framework: Bearer Token Usage](http://tools.ietf.org/html/rfc6750)
+* [OAuth 2.0 Threat Model and Security Considerations](http://tools.ietf.org/html/rfc6819)
+* [Assertion Framework for OAuth 2.0 Client Authentication and Authorization Grants](http://tools.ietf.org/html/draft-ietf-oauth-assertions-15)
+* [JSON Web Token (JWT) Profile for OAuth 2.0 Client Authentication and Authorization Grants](http://tools.ietf.org/html/draft-ietf-oauth-jwt-bearer-08)
+
+### Claims-Based Identity and Access Control
+
+* [Claims-based identity (Wikipedia)](http://en.wikipedia.org/wiki/Claims-based_identity)
+* [A Guide to Claims-Based Identity and Access Control (2nd Edition)](http://msdn.microsoft.com/en-us/library/ff423674.aspx)
+
+### Cryptography
+
+* [Handbook of Applied Cryptography](http://cacr.uwaterloo.ca/hac/)
+
+### Access Control Models
+
+* [Mandatory access control](http://en.wikipedia.org/wiki/Mandatory_access_control)
+* [Discretionary access control](http://en.wikipedia.org/wiki/Discretionary_access_control)
+* [Role-based access control](http://en.wikipedia.org/wiki/Role-based_access_control)
+* [Group identifier](http://en.wikipedia.org/wiki/Group_identifier_(Unix))
+* [Access control list](http://en.wikipedia.org/wiki/Access_control_lists)
+* [File system permissions](http://en.wikipedia.org/wiki/Filesystem_permissions)
+* [An Introduction To Role-Based Access Control (NIST)](http://csrc.nist.gov/groups/SNS/rbac/documents/design_implementation/Intro_role_based_access.htm)
+* [The NIST Model for Role-Based Access Control: Towards a Unified Standard](http://csrc.nist.gov/rbac/sandhu-ferraiolo-kuhn-00.pdf)
+* [A Critique of the ANSI Standard on Role Based Access Control](https://www.cs.purdue.edu/homes/ninghui/courses/Spring06/lectures/aboutRBACStandard.pdf)
+* [Proposed NIST Standard for Role-Based Access Control](https://cs.nmt.edu/~doshin/t/s10/cs589/pub/5.Ferraiolo-NISTstdRBAC.pdf)
+* [Role-Based Access Controls, 15th National Computer Security Conference](http://arxiv.org/pdf/0903.2171.pdf)
+* [Role-Based Access Control, Second Edition](), David F. Ferraiolo, D. Richard Kuhn, Ramaswamy Chandramouli 
+* [Roles vs. Groups](http://profsandhu.com/workshop/role-group.pdf), Ravi Sandhu
+* [Role Based Access Control Models](http://profsandhu.com/journals/computer/i94rbac(org).pdf) Ravi S. Sandhu, Edward J. Coyne, Hal L. Feinstein, Charles E. Youman
+* [dRBAC: Distributed Role-based Access Control for Dynamic Coalition Environments](http://www.cs.nyu.edu/vijayk/papers/drbac-icdcs02.pdf)
