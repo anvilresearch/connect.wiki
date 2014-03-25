@@ -45,6 +45,7 @@
 * [Public-Key Cryptography Standards (PKCS) #1: RSA Cryptography Specifications Version 2.1](http://tools.ietf.org/html/rfc3447) RFC 3447
 * Description of [RSAES-OAEP](http://tools.ietf.org/html/rfc3447#section-7.1) algorithm required for JWE
 * [RSA PCKS1 v2.1 RSAES-OAEP algorithm](http://crypto.stackexchange.com/questions/10145/rsa-pcks1-v2-1-rsaes-oaep-algorithm)
+* [Glossary of cryptographic keys](http://en.wikipedia.org/wiki/Glossary_of_cryptographic_keys)
 
 ### Access Control Models
 
