@@ -42,6 +42,9 @@
 * [Javascript Cryptography Considered Harmful](http://www.matasano.com/articles/javascript-cryptography/)
 * [The Matasano Crypto Challenges](http://www.matasano.com/articles/crypto-challenges/)
 * [The Matasano Crypto Challenges (Pinboard)](https://blog.pinboard.in/2013/04/the_matasano_crypto_challenges/)
+* [Public-Key Cryptography Standards (PKCS) #1: RSA Cryptography Specifications Version 2.1](http://tools.ietf.org/html/rfc3447) RFC 3447
+* Description of [RSAES-OAEP](http://tools.ietf.org/html/rfc3447#section-7.1) algorithm required for JWE
+* [RSA PCKS1 v2.1 RSAES-OAEP algorithm](http://crypto.stackexchange.com/questions/10145/rsa-pcks1-v2-1-rsaes-oaep-algorithm)
 
 ### Access Control Models
 
