@@ -46,6 +46,7 @@
 * Description of [RSAES-OAEP](http://tools.ietf.org/html/rfc3447#section-7.1) algorithm required for JWE
 * [RSA PCKS1 v2.1 RSAES-OAEP algorithm](http://crypto.stackexchange.com/questions/10145/rsa-pcks1-v2-1-rsaes-oaep-algorithm) StackOverflow
 * [Glossary of cryptographic keys](http://en.wikipedia.org/wiki/Glossary_of_cryptographic_keys)
+* [Optimal Asymmetric Encryption Padding](http://en.wikipedia.org/wiki/Optimal_asymmetric_encryption_padding)
 
 ### Access Control Models
 
