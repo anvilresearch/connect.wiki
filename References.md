@@ -17,9 +17,9 @@
 
 ### OAuth 2.0
 
-* RFC 6749 [The OAuth 2.0 Authorization Framework](http://tools.ietf.org/html/rfc6749)
-* RFC 6750 [The OAuth 2.0 Authorization Framework: Bearer Token Usage](http://tools.ietf.org/html/rfc6750)
-* RFC 6819 [OAuth 2.0 Threat Model and Security Considerations](http://tools.ietf.org/html/rfc6819)
+* **RFC 6749** [The OAuth 2.0 Authorization Framework](http://tools.ietf.org/html/rfc6749)
+* **RFC 6750** [The OAuth 2.0 Authorization Framework: Bearer Token Usage](http://tools.ietf.org/html/rfc6750)
+* **RFC 6819** [OAuth 2.0 Threat Model and Security Considerations](http://tools.ietf.org/html/rfc6819)
 * [Assertion Framework for OAuth 2.0 Client Authentication and Authorization Grants](http://tools.ietf.org/html/draft-ietf-oauth-assertions-15)
 * [JSON Web Token (JWT) Profile for OAuth 2.0 Client Authentication and Authorization Grants](http://tools.ietf.org/html/draft-ietf-oauth-jwt-bearer-08)
 
@@ -30,7 +30,7 @@
 
 ### Webfinger
 
-* RFC 7033 [WebFinger](http://tools.ietf.org/html/rfc7033)
+* **RFC 7033** [WebFinger](http://tools.ietf.org/html/rfc7033)
 * [Bootstrapping WebFinger decentralized discovery with WebFist](http://www.onebigfluke.com/2013/06/bootstrapping-webfinger-with-webfist.html)
 
 ### Cryptography
@@ -46,7 +46,7 @@
 * [Javascript Cryptography Considered Harmful](http://www.matasano.com/articles/javascript-cryptography/)
 * [The Matasano Crypto Challenges](http://www.matasano.com/articles/crypto-challenges/)
 * [The Matasano Crypto Challenges (Pinboard)](https://blog.pinboard.in/2013/04/the_matasano_crypto_challenges/)
-* [Public-Key Cryptography Standards (PKCS) #1: RSA Cryptography Specifications Version 2.1](http://tools.ietf.org/html/rfc3447) RFC 3447
+* **RFC 3447** [Public-Key Cryptography Standards (PKCS) #1: RSA Cryptography Specifications Version 2.1](http://tools.ietf.org/html/rfc3447)
 * Description of [RSAES-OAEP](http://tools.ietf.org/html/rfc3447#section-7.1) algorithm required for JWE
 * [RSA PCKS1 v2.1 RSAES-OAEP algorithm](http://crypto.stackexchange.com/questions/10145/rsa-pcks1-v2-1-rsaes-oaep-algorithm) StackOverflow
 * [Glossary of cryptographic keys](http://en.wikipedia.org/wiki/Glossary_of_cryptographic_keys)
