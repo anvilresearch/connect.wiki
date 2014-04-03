@@ -65,15 +65,24 @@
 * [Group identifier](http://en.wikipedia.org/wiki/Group_identifier_(Unix))
 * [Access control list](http://en.wikipedia.org/wiki/Access_control_lists)
 * [File system permissions](http://en.wikipedia.org/wiki/Filesystem_permissions)
-* [An Introduction To Role-Based Access Control (NIST)](http://csrc.nist.gov/groups/SNS/rbac/documents/design_implementation/Intro_role_based_access.htm)
-* [The NIST Model for Role-Based Access Control: Towards a Unified Standard](http://csrc.nist.gov/rbac/sandhu-ferraiolo-kuhn-00.pdf)
+
+#### Role-Based Access Control
+
+* **NIST** [An Introduction To Role-Based Access Control (NIST)](http://csrc.nist.gov/groups/SNS/rbac/documents/design_implementation/Intro_role_based_access.htm)
+* **NIST** [The NIST Model for Role-Based Access Control: Towards a Unified Standard](http://csrc.nist.gov/rbac/sandhu-ferraiolo-kuhn-00.pdf)
 * [A Critique of the ANSI Standard on Role Based Access Control](https://www.cs.purdue.edu/homes/ninghui/courses/Spring06/lectures/aboutRBACStandard.pdf)
 * [Proposed NIST Standard for Role-Based Access Control](https://cs.nmt.edu/~doshin/t/s10/cs589/pub/5.Ferraiolo-NISTstdRBAC.pdf)
 * [Role-Based Access Controls, 15th National Computer Security Conference](http://arxiv.org/pdf/0903.2171.pdf)
 * [Role-Based Access Control, Second Edition](), David F. Ferraiolo, D. Richard Kuhn, Ramaswamy Chandramouli 
 * [Roles vs. Groups](http://profsandhu.com/workshop/role-group.pdf), Ravi Sandhu
 * [Role Based Access Control Models](http://profsandhu.com/journals/computer/i94rbac(org).pdf) Ravi S. Sandhu, Edward J. Coyne, Hal L. Feinstein, Charles E. Youman
+
+Distributed Role-Based Access Control
+
 * [dRBAC: Distributed Role-based Access Control for Dynamic Coalition Environments](http://www.cs.nyu.edu/vijayk/papers/drbac-icdcs02.pdf)
 * [Cassandra: Distributed Access Control Policies with Tunable Expressiveness](http://research.microsoft.com/pubs/76082/becker04cassandra-policy2004.pdf)
 * [Role-based access control and single sign-on for Web services](http://liu.diva-portal.org/smash/record.jsf?pid=diva2:17631), Falkcrona, Jerry (Linköping University, Department of Electrical Engineering)
+
+#### Rule-Based Access Control
+
 * [Rule-based access control (IBM developerWorks)](http://www.ibm.com/developerworks/webservices/library/ws-soa-access/index.html)
