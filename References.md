@@ -15,6 +15,7 @@
 * [JSON Web Key (JWK)](http://tools.ietf.org/html/draft-ietf-jose-json-web-key-24)
 * [Using OAuth 2.0 for Server to Server Applications](https://developers.google.com/accounts/docs/OAuth2ServiceAccount)
 * [Secure Messaging vs. Javascript Object Signing and Encryption](http://manu.sporny.org/2013/sm-vs-jose/)
+* **GitHub** [kjur / jsjws](https://github.com/kjur/jsjws)
 
 ### OAuth 2.0
 
