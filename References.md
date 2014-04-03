@@ -3,7 +3,6 @@
 * [OpenID Connect](http://openid.net/connect/)
 * [OpenID Connect Core 1.0](http://openid.net/specs/openid-connect-core-1_0.html)
 * [OpenID Connect Implicit Client Implementer's Guide 1.0](http://openid.net/specs/openid-connect-implicit-1_0.html)
-* [WebFinger](http://tools.ietf.org/html/rfc7033)
 * [Native Applications](http://openid.net/wg/napps/)
 * [OpenID Connect is Here](https://www.tbray.org/ongoing/When/201x/2014/03/01/OpenID-Connect), Tim Bray
 
@@ -28,6 +27,11 @@
 
 * [Claims-based identity (Wikipedia)](http://en.wikipedia.org/wiki/Claims-based_identity)
 * [A Guide to Claims-Based Identity and Access Control (2nd Edition)](http://msdn.microsoft.com/en-us/library/ff423674.aspx)
+
+### Webfinger
+
+* [WebFinger](http://tools.ietf.org/html/rfc7033) (RFC7033)
+* [Bootstrapping WebFinger decentralized discovery with WebFist](http://www.onebigfluke.com/2013/06/bootstrapping-webfinger-with-webfist.html)
 
 ### Cryptography
 
