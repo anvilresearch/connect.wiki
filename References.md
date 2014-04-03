@@ -17,9 +17,9 @@
 
 ### OAuth 2.0
 
-* [The OAuth 2.0 Authorization Framework](http://tools.ietf.org/html/rfc6749) RFC 6749
-* [The OAuth 2.0 Authorization Framework: Bearer Token Usage](http://tools.ietf.org/html/rfc6750) RFC 6750
-* [OAuth 2.0 Threat Model and Security Considerations](http://tools.ietf.org/html/rfc6819) RFC 6819
+* RFC 6749 [The OAuth 2.0 Authorization Framework](http://tools.ietf.org/html/rfc6749)
+* RFC 6750 [The OAuth 2.0 Authorization Framework: Bearer Token Usage](http://tools.ietf.org/html/rfc6750)
+* RFC 6819 [OAuth 2.0 Threat Model and Security Considerations](http://tools.ietf.org/html/rfc6819)
 * [Assertion Framework for OAuth 2.0 Client Authentication and Authorization Grants](http://tools.ietf.org/html/draft-ietf-oauth-assertions-15)
 * [JSON Web Token (JWT) Profile for OAuth 2.0 Client Authentication and Authorization Grants](http://tools.ietf.org/html/draft-ietf-oauth-jwt-bearer-08)
 
@@ -30,7 +30,7 @@
 
 ### Webfinger
 
-* [WebFinger](http://tools.ietf.org/html/rfc7033) RFC 7033
+* RFC 7033 [WebFinger](http://tools.ietf.org/html/rfc7033)
 * [Bootstrapping WebFinger decentralized discovery with WebFist](http://www.onebigfluke.com/2013/06/bootstrapping-webfinger-with-webfist.html)
 
 ### Cryptography
