@@ -15,6 +15,9 @@
 * [JSON Web Key (JWK)](http://tools.ietf.org/html/draft-ietf-jose-json-web-key-24)
 * [Using OAuth 2.0 for Server to Server Applications](https://developers.google.com/accounts/docs/OAuth2ServiceAccount)
 * [Secure Messaging vs. Javascript Object Signing and Encryption](http://manu.sporny.org/2013/sm-vs-jose/)
+* **GitHub** [Anvil Connect JWT](https://github.com/christiansmith/anvil-connect/blob/master/lib/JWT.js)
+* **GitHub** [hokaccha / node-jwt-simple](https://github.com/hokaccha/node-jwt-simple)
+* **GitHub** [berngp / node-green-jwt](https://github.com/berngp/node-green-jwt)
 * **GitHub** [kjur / jsjws](https://github.com/kjur/jsjws)
 * **GitHub** [davedoesdev / node-jsjws](https://github.com/davedoesdev/node-jsjws)
 
