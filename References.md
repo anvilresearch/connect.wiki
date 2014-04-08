@@ -2,11 +2,13 @@
 
 * [OpenID Connect](http://openid.net/connect/)
 * [OpenID Connect Core 1.0](http://openid.net/specs/openid-connect-core-1_0.html)
+* [OpenID Connect Discovery 1.0](http://openid.net/specs/openid-connect-discovery-1_0.html)
 * [OpenID Connect Dynamic Client Registration 1.0](http://openid.net/specs/openid-connect-registration-1_0.html)
 * [OpenID Connect Session Management 1.0 - draft 19](http://openid.net/specs/openid-connect-session-1_0.html)
 * [OpenID Connect Implicit Client Implementer's Guide 1.0](http://openid.net/specs/openid-connect-implicit-1_0.html)
 * [Native Applications](http://openid.net/wg/napps/)
 * [OpenID Connect is Here](https://www.tbray.org/ongoing/When/201x/2014/03/01/OpenID-Connect), Tim Bray
+* **RFC 5785** [Defining Well-Known Uniform Resource Identifiers (URIs)](http://tools.ietf.org/html/rfc5785)
 
 ### JSON Web Tokens
 
