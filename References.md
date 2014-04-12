@@ -95,3 +95,7 @@ Distributed Role-Based Access Control
 #### Rule-Based Access Control
 
 * [Rule-based access control (IBM developerWorks)](http://www.ibm.com/developerworks/webservices/library/ws-soa-access/index.html)
+
+#### Known Third-Party Security Bugs & Vulnerabilities
+
+* [Heartbleed](http://heartbleed.com/)
