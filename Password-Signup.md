@@ -96,6 +96,7 @@
         &scope=openid%20profile
         &state=af0ifjsldkj
         &nonce=n-0S6_WzA2Mj HTTP/1.1
+        &authorize=true                              // non-normative
         Host: server.example.com 
 
 8. OP issues Authorization Code
@@ -158,7 +159,86 @@
 
 ##### Example 
 
-x. OP redirects to RP<sub>3</sub> `redirect uri`
+1. User arrives at OP `/authorize` endpoint by User-Agent request or redirect
+
+        GET /authorize?
+          response_type=id_token%20token
+          &client_id=s6BhdRkqt3
+          &redirect_uri=https%3A%2F%2Fclient.example.org%2Fcb
+          &scope=openid%20profile
+          &state=af0ifjsldkj
+          &nonce=n-0S6_WzA2Mj HTTP/1.1
+        Host: server.example.com
+
+
+2. OP redirects unauthenticated request to `/signin` page
+
+        HTTP/1.1 302 Found
+        Location: https://server.example.org/signin?target=
+          https%3A%2F%2Fserver.example.org%2Fauthorize?
+          response_type=id_token%20token
+          &client_id=s6BhdRkqt3
+          &redirect_uri=https%3A%2F%2Fclient.example.org%2Fcb
+          &scope=openid%20profile
+          &state=af0ifjsldkj
+          &nonce=n-0S6_WzA2Mj
+
+3. User follows "Signup" link
+
+        GET /signup?target=
+          https%3A%2F%2Fserver.example.org%2Fauthorize?
+          response_type=id_token%20token
+          &client_id=s6BhdRkqt3
+          &redirect_uri=https%3A%2F%2Fclient.example.org%2Fcb
+          &scope=openid%20profile
+          &state=af0ifjsldkj
+          &nonce=n-0S6_WzA2MjHTTP/1.1 
+        Host: server.example.com 
+
+4. User submit email, password, and optional info to `/signup` endpoint
+
+        POST /signup HTTP/1.1
+        Host: server.example.com
+        Content-Type: application/x-www-form-urlencoded
+        username=smith@anvil.io
+        &password=1337secret
+        &target=https%3A%2F%2Fserver.example.org%2Fauthorize?
+          response_type=id_token%20token
+          &client_id=s6BhdRkqt3
+          &redirect_uri=https%3A%2F%2Fclient.example.org%2Fcb
+          &scope=openid%20profile
+          &state=af0ifjsldkj
+          &nonce=n-0S6_WzA2Mj 
+
+5. OP hashes password and provisions user
+ 
+6. OP redirects to GET `/authorize` endpoint (with original query)
+
+        HTTP/1.1 302 Found
+        Location: https%3A%2F%2Fserver.example.org%2Fauthorize?
+          response_type=id_token%20token
+          &client_id=s6BhdRkqt3
+          &redirect_uri=https%3A%2F%2Fclient.example.org%2Fcb
+          &scope=openid%20profile
+          &state=af0ifjsldkj
+          &nonce=n-0S6_WzA2Mj
+
+7. User submits consent
+
+        POST /signup HTTP/1.1
+        Host: server.example.com
+        Content-Type: application/x-www-form-urlencoded
+        response_type=id_token%20token
+        &client_id=s6BhdRkqt3
+        &redirect_uri=https%3A%2F%2Fclient.example.org%2Fcb
+        &scope=openid%20profile
+        &state=af0ifjsldkj
+        &nonce=n-0S6_WzA2Mj HTTP/1.1
+        &authorize=true                              // non-normative
+        Host: server.example.com 
+
+
+8. OP issues ID/Access Tokens
 
         HTTP/1.1 302 Found
         Location: https://client.example.org/cb#
@@ -168,7 +248,7 @@ x. OP redirects to RP<sub>3</sub> `redirect uri`
           &expires_in=3600
           &state=af0ifjsldkj
  
-x. RP<sub>3</sub> initializes session in browser
+9. RP<sub>3</sub> initializes session in browser
     1. verify signatures and decode tokens
     2. query `/userinfo` endpoint
     3. encrypt tokens with cookie secret?
