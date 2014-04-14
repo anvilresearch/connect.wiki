@@ -6,6 +6,18 @@
 * should result in browser session with OP
 * should result in RP session
 
+#### Views
+
+* `/signup`
+* `/signin`
+* `/authorize`
+
+#### Endpoints
+
+* `/authorize`
+* `/token`
+* `/userinfo`
+
 #### User Story
 
     Given I am an anonymous user
