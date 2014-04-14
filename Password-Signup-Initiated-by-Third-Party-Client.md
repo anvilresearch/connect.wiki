@@ -20,8 +20,6 @@
   
 #### Authorization Code Flow  
    
-##### Example
-
 1. User arrives at OP `/authorize` endpoint by User-Agent request or redirect
 
         GET /authorize?
@@ -142,22 +140,9 @@
 
 11. RP<sub>3</sub> establishes session independent of OP. 
 
-
-
-
+---
 
 #### Implicit Flow
-
-##### Additional requirements
-
-* should result in a browser session for RP<sub>3</sub>
-  * ID Token
-  * Access Token
-  * encrypted in localStorage
-  * decryption key in cookie
-
-
-##### Example 
 
 1. User arrives at OP `/authorize` endpoint by User-Agent request or redirect
 
@@ -253,3 +238,5 @@
     2. query `/userinfo` endpoint
     3. encrypt tokens with cookie secret?
     4. store encrypted tokens in localStorage?
+
+---
