@@ -1,3 +1,7 @@
+### Simple Authentication
+
+* [[Signup and Authentication via Third Party Provider Initiated by Third Party Client]]
+
 ### Third Party Authorization Scenarios
 
 * [[Password Signup and Authorization Initiated by Third Party Client]]
