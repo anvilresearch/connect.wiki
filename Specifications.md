@@ -13,7 +13,7 @@ In addition to authenticating with ID Tokens, trusted clients may require access
 
 ### Third Party Authorization
 
-These cases demonstrate OAuth-style authorization for third party API access with the addition of OpenID Connect's identity layer. This is not "single sign-on", as the relying parties maintain their own user sessions. Explicit consent is required.
+Anvil Connect can be used to provide third parties with API access. These scenarios require the user's explicit consent as part of the authorization flow. The relying party maintains its own user session.
 
 * [[Password Authentication with Authorization Initiated by Third Party Client]]
 * [[Third Party Provider Authentication with Authorization Initiated by Third Party Client]]
