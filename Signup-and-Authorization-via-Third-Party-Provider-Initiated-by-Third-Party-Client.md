@@ -4,8 +4,8 @@
 * should store third party tokens with the new account
 * should issue security tokens
 * should result in browser session with OP
-* should result in OP<sub>3</sub> session
-* should result in RP session
+* may result in third party provider session
+* should result in a third party client session
 
 #### User Story
 
