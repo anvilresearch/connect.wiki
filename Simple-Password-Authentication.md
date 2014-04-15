@@ -1,5 +1,4 @@
 
-
 #### Requirements
 
 Anvil Connect Simple Authentication:
@@ -41,3 +40,16 @@ Anvil Connect Simple User Registration:
      And I submit valid email and password credentials
     Then I should be redirected to the RP
      And I should be authenticated
+
+#### Authorization Code Flow Example
+
+
+
+#### Implicit Flow Example
+
+
+
+#### Hybrid Flow Example
+
+
+
