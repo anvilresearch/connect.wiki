@@ -1,6 +1,6 @@
 ### Third Party Authorization Scenarios
 
-* [[Password Signup Initiated by Third Party Client]]
+* [[Password Signup and Authorization Initiated by Third Party Client]]
 * [[Password Sign-in]]
 * [[Federated Signup]]
 * [[Federated Sign-in]]
