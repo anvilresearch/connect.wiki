@@ -1,7 +1,6 @@
-
 #### Requirements
 
-Anvil Connect Simple Authentication:
+##### Anvil Connect Simple Authentication:
 
 * should require RP to be within the security realm of the authorization server
 * should require RP to have prescribed scope of `openid`, `profile`, and `email`
@@ -14,7 +13,7 @@ Anvil Connect Simple Authentication:
 * should result in browser session with OP
 * should result in RP session
 
-Anvil Connect Simple User Registration:
+##### Anvil Connect Simple User Registration:
 
 * should provision a user account based on form submission
 * should hash the user's password
