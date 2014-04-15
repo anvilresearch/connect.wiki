@@ -2,7 +2,9 @@
 
 Using Anvil Connect, trusted clients (i.e., applications within the same security realm as the authorization server) can authenticate by obtaining an ID Token and establishing their own session. They do not require the authorization step. Scope is predetermined during client registration. User consent is implied. These examples apply when access to protected resources outside the scope of the client is not required.
 
+* [[Simple Password Registration]]
 * [[Simple Password Authentication]]
+* [[Simple Third Party Provider Registration]]
 * [[Simple Third Party Provider Authentication]]
 
 ### Simple Authentication with Authorization
