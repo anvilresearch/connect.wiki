@@ -23,13 +23,14 @@
 
 1. User arrives at OP `/authorize` endpoint by User-Agent request or redirect
 2. OP validates parameters and initiates authentication via third party provider
-3. Third party provider issues security tokens and redirects to OP callback endpoint
-4. OP verifies security tokens
-5. OP creates user account and stores third party security tokens
-8. OP issues Authorization Code
-9. RP<sub>3</sub> requests ID/Access Tokens from `/token` endpoint
-10. OP issues ID Token (and Access Token?)
-11. RP<sub>3</sub> establishes session independent of OP. 
+3. Third party provider issues authorization code and redirects to OP callback endpoint
+4. OP requests security tokens from third party provider
+5. OP verifies security tokens
+6. OP creates user account and stores third party security tokens
+7. OP issues Authorization Code
+8. RP<sub>3</sub> requests ID/Access Tokens from `/token` endpoint
+9. OP issues ID Token (and Access Token?)
+10. RP<sub>3</sub> establishes session independent of OP. 
 
 ---
 
