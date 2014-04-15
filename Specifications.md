@@ -1,6 +1,6 @@
 ### Simple Authentication
 
-These cases involve trusted clients and do not require the authorization step. User consent and scope are predetermined and implied.
+Trusted clients can authenticate by obtaining an ID Token and establishing a session. They do not require the authorization step. Scope is predetermined during client registration. User consent is implied. These examples apply when access to protected resources outside the scope of the client is not required.
 
 * [[Password Authentication Initiated by Trusted Client]]
 * [[Third Party Provider Authentication Initiated by Trusted Client]]
