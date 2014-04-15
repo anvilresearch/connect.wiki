@@ -15,9 +15,7 @@ These cases demonstrate OAuth-style authorization for third party API access wit
 
 ### Single Sign-On
 
-These cases demonstrate SAML/CAS-like single sign-on via [OpenID Connect Session Management](http://openid.net/specs/openid-connect-session-1_0.html), where the relying party polls the user's session state at the OP. Consent is predetermined and implied.
+SAML/CAS-like single sign-on via [OpenID Connect Session Management](http://openid.net/specs/openid-connect-session-1_0.html), where the relying party polls the user's session state at the OP. Consent is predetermined and implied.
 
-* [[Password Signup]]
-* [[Password Sign-in]]
-* [[Federated Signup]]
-* [[Federated Sign-in]]
+* [[Password SSO]]
+* [[Third Party Provider SSO]]
