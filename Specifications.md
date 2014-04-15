@@ -21,7 +21,7 @@ Anvil Connect can be used to provide third parties with API access. These scenar
 
 ### Single Sign-On
 
-SAML/CAS-like single sign-on via [OpenID Connect Session Management](http://openid.net/specs/openid-connect-session-1_0.html), where the relying party polls the user's session state at the OP. Consent is predetermined and implied.
+Anvil Connect also supports Single Sign-On via [OpenID Connect Session Management](http://openid.net/specs/openid-connect-session-1_0.html). 
 
 * [[Password SSO]]
 * [[Third Party Provider SSO]]
