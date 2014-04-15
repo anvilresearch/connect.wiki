@@ -2,7 +2,8 @@
 
 These cases involve trusted clients and do not require the authorization step. User consent and scope are predetermined and implied.
 
-* [[Signup and Authentication via Third Party Provider Initiated by Third Party Client]]
+* [[Authentication via Third Party Provider Initiated by Third Party Client (server)]]
+* [[Authentication via Third Party Provider Initiated by Third Party Client (browser)]]
 
 ### Third Party Authorization
 
