@@ -7,6 +7,19 @@
 * may result in third party provider session
 * should result in a third party client session
 
+#### Views
+
+* `/signup`
+* `/signin`
+* `/authorize`
+
+#### Endpoints
+
+* `/authorize`
+* `/token`
+* `/callback`
+* `/userinfo`
+
 #### User Story
 
     Given I am an anonymous user
@@ -16,7 +29,8 @@
      And I am authenticated with the third party
      And I consent to authorize the OP
     Then I should be redirected to the OP
-     And I should be redirected to the RP
+    When I consent to authorize the RP
+    Then I should be redirected to the RP
      And I should be authenticated
 
 #### Authorization Code Flow Example
