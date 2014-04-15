@@ -23,16 +23,14 @@
 
 1. User arrives at OP `/authorize` endpoint by User-Agent request or redirect
 2. OP validates parameters and initiates authentication via third party provider
-3. ...
-4. Third party provider redirects to ...
-
-...
-6. OP redirects to GET `/authorize` endpoint (with original query)
-7. User submits consent
+3. Third party provider issues security tokens and redirects to OP callback endpoint
+4. OP verifies security tokens
+5. OP creates user account and stores third party security tokens
 8. OP issues Authorization Code
 9. RP<sub>3</sub> requests ID/Access Tokens from `/token` endpoint
 10. OP issues ID Token (and Access Token?)
 11. RP<sub>3</sub> establishes session independent of OP. 
+
 ---
 
 #### Implicit Flow Example
