@@ -13,22 +13,6 @@
 * should result in browser session with OP
 * should result in RP session
 
-##### Anvil Connect Simple User Registration:
-
-* should provision a user account based on form submission
-* should hash the user's password
-* should authenticate the user
-
-
-#### Signup User Story
-
-    Given I am an anonymous user
-     And I visit a RP
-     And I have not yet registered
-    When I choose to sign up
-     And I submit valid email and password credentials
-    Then I should be redirected to the RP
-     And I should be authenticated
 
 #### Sign-in User Story
 
