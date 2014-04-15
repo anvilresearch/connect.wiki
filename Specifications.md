@@ -7,7 +7,7 @@ Using Anvil Connect, trusted clients (i.e., applications within the same securit
 
 ### Simple Authentication with Authorization
 
-In addition to authenticating with ID Tokens, trusted clients may require access to protected resources on other systems within the same security realm as the authorization.
+In addition to authenticating with ID Tokens, trusted clients may require access to protected resources on other systems within the same security realm as the authorization server.
 
 ### Third Party Authorization
 
