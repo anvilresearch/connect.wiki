@@ -1,9 +1,13 @@
 ### Simple Authentication
 
-Trusted clients (i.e., applications within the same security realm as the authorization server) can authenticate by obtaining an ID Token and establishing their own session. They do not require the authorization step. Scope is predetermined during client registration. User consent is implied. These examples apply when access to protected resources outside the scope of the client is not required.
+Using Anvil Connect, trusted clients (i.e., applications within the same security realm as the authorization server) can authenticate by obtaining an ID Token and establishing their own session. They do not require the authorization step. Scope is predetermined during client registration. User consent is implied. These examples apply when access to protected resources outside the scope of the client is not required.
 
 * [[Password Authentication Initiated by Trusted Client]]
 * [[Third Party Provider Authentication Initiated by Trusted Client]]
+
+### Simple Authentication with Authorization
+
+In addition to authenticating with ID Tokens, trusted clients may require access to protected resources on other systems within the same security realm as the authorization.
 
 ### Third Party Authorization
 
