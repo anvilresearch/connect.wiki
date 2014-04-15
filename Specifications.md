@@ -9,8 +9,8 @@ These cases involve trusted clients and do not require the authorization step. U
 
 These cases demonstrate OAuth-style authorization for third party API access with the addition of OpenID Connect's identity layer. This is not "single sign-on", as the relying parties maintain their own user sessions. Explicit consent is required.
 
-* [[Authorization via Password Authentication Initiated by Third Party Client]]
-* [[Authorization via Third Party Provider Authentication Initiated by Third Party Client]]
+* [[Password Authentication with Authorization Initiated by Third Party Client]]
+* [[Third Party Provider Authentication with Authorization Initiated by Third Party Client]]
 
 
 ### Single Sign-On
