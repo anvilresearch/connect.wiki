@@ -17,7 +17,7 @@ Anvil Connect can be used to provide third parties with API access. These scenar
 
 * [[Password Authentication with Authorization Initiated by Third Party Client]]
 * [[Third Party Provider Authentication with Authorization Initiated by Third Party Client]]
-
+* [[Third Party Provider Authorization with Existing User Initiated by Third Party Client]]
 
 ### Single Sign-On
 
