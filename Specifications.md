@@ -4,6 +4,8 @@ Anvil Connect supports a variety of authentication and authorization scenarios v
 
 Applications within the same security realm as an authorization server (trusted clients) authenticate and obtain security tokens according to the flows specified by OpenID Connect. With trusted clients, however, it is not necessary to prompt the user for explicit authorization. Scope is predetermined during client configuration, and because of the trust relationship between the client and authorization server, user consent is implied. By default, access token scope is limited to the user's profile and email. Additional scope may be configured for the client in order to access other protected resources. With Simple Authentication and Authorization, the client maintains its own session via cookies or localStorage.
 
+Registration of trusted clients requires privileged credentials.
+
 * [[Simple Password Registration]]
 * [[Simple Password Authentication]]
 * [[Simple Third Party Provider Registration]]
