@@ -1,6 +1,8 @@
+Anvil Connect supports a variety of authentication and authorization scenarios via OpenID Connect and OAuth 2.0. 
+
 ### Simple Authentication
 
-Using Anvil Connect, trusted clients (i.e., applications within the same security realm as the authorization server) can authenticate by obtaining an ID Token and establishing their own session via cookies or localStorage. Explicit user authorization is not required in this case. Scope is predetermined during client registration. User consent is implied. These examples apply when access to protected resources outside the scope of the client is not required.
+Trusted clients (i.e., applications within the same security realm as the authorization server) can authenticate by obtaining an ID Token and establishing their own session via cookies or localStorage. It is not necessary to prompt the user for explicit authorization in this case. Scope is predetermined during client registration. User consent is implied. These examples apply when access to protected resources outside the scope of the client is not required.
 
 * [[Simple Password Registration]]
 * [[Simple Password Authentication]]
@@ -9,7 +11,7 @@ Using Anvil Connect, trusted clients (i.e., applications within the same securit
 
 ### Simple Authentication with Authorization
 
-In addition to authenticating with ID Tokens, trusted clients may require access to protected resources on other systems within the same security realm as the authorization server. In this case, the requirements are the same as for Simple Authentication, with additional prescribed and issued scopes as required by the client.
+In addition to authenticating with ID Tokens, Anvil Connect issues Access Tokens. Trusted clients may require access to protected resources on other systems within the same security realm as the authorization server. In this case, the requirements are the same as for Simple Authentication, with additional prescribed and issued scopes as required by the client.
 
 ### Third Party Authorization
 
