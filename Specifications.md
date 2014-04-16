@@ -20,4 +20,4 @@ Applications outside the security realm of the authorization server (third party
 
 ### Single Sign-On
 
-Anvil Connect supports [[Single Sign-On]] via [OpenID Connect Session Management](http://openid.net/specs/openid-connect-session-1_0.html). 
+Anvil Connect supports [[Single Sign-On]] via [OpenID Connect Session Management](http://openid.net/specs/openid-connect-session-1_0.html). To deliver a SSO experience, clients rely on the user's session with the authorization server instead of maintaining their own.
