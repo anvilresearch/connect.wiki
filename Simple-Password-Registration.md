@@ -105,11 +105,44 @@
 
 0. Register trusted client
 0. OPTIONAL Navigate to authorize endpoint (and redirect to signin if unauthenticated)
-1. Navigate or redirect to the signup view with an encoded target parameter
-2. Post email and password credentials to signup endpoint
-3. Redirect to authorize endpoint
+
+        GET /authorize?
+          response_type=idtoken%20token
+          &client_id=s6BhdRkqt3
+          &redirect_uri=https%3A%2F%2Fclient.example.org%2Fcb
+          &scope=openid%20profile
+          &state=af0ifjsldkj
+          &nonce=n-0S6_WzA2Mj HTTP/1.1
+        Host: server.example.com 
+
+1. User navigates or is redirected to the signup view with base64url encoded authorization request as target
+
+        GET /signup?target=BASE64URL_ENCODED_AUTH_REQUEST HTTP/1.1
+        Host: server.example.com 
+
+2. User submits email and password credentials to signup endpoint
+
+        POST /signup HTTP/1.1
+        Host: server.example.com
+        Content-Type: application/x-www-form-urlencoded
+        username=smith@anvil.io
+        &password=1337secret
+        &target=BASE64URL_ENCODED_AUTH_REQUEST
+
+3. OP redirects to target
+
+        HTTP/1.1 302 Found
+        Location: BASE64URL_ENCODED_AUTH_REQUEST
+
 4. Issue tokens and redirect to client
 
-#### Hybrid Flow Example
+        HTTP/1.1 302 Found
+        Location: https://client.example.org/cb#
+          access_token=SlAV32hkKG
+          &token_type=bearer
+          &id_token=eyJ0 ... NiJ9.eyJ1c ... I6IjIifX0.DeWt4Qu ... ZXso
+          &expires_in=3600
+          &state=af0ifjsldkj
 
+#### Hybrid Flow Example
 
