@@ -1,0 +1,8 @@
+#### Existing Session User Story
+
+    Given I am an anonymous user
+     And I visit a RP
+     And I have an existing session at the OP
+    When I choose to sign in
+    Then I should be redirected to the RP
+     And I should be authenticated
