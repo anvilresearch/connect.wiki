@@ -29,6 +29,8 @@
      And I should be authenticated
 
 
+#### Authorization Code Flow Example
+
 0. **OPTIONAL** Navigate to authorize endpoint (and redirect to signin if unauthenticated)
 
         GET /authorize?
