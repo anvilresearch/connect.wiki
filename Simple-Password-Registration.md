@@ -75,7 +75,7 @@
         grant_type=authorization_code&code=SplxlOBeZQQYbYS6WxSbIA
           &redirect_uri=https%3A%2F%2Fclient.example.org%2Fcb
 
-6. Issue tokens and redirect to client
+6. OP issues tokens
 
         HTTP/1.1 200 OK
         Content-Type: application/json
