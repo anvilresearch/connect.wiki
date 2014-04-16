@@ -28,7 +28,6 @@
 
 #### Authorization Code Flow Example
 
-0. Register trusted client
 0. **OPTIONAL** Navigate to authorize endpoint (and redirect to signin if unauthenticated)
 
         GET /authorize?
@@ -103,7 +102,6 @@
 
 #### Implicit Flow Example
 
-0. Register trusted client
 0. OPTIONAL Navigate to authorize endpoint (and redirect to signin if unauthenticated)
 
         GET /authorize?
@@ -134,7 +132,7 @@
         HTTP/1.1 302 Found
         Location: BASE64URL_ENCODED_AUTH_REQUEST
 
-4. Issue tokens and redirect to client
+4. OP issues security tokens and redirects to RP
 
         HTTP/1.1 302 Found
         Location: https://client.example.org/cb#
@@ -144,5 +142,6 @@
           &expires_in=3600
           &state=af0ifjsldkj
 
-#### Hybrid Flow Example
+5. RP establishes client-local session.
 
+#### Hybrid Flow Example
