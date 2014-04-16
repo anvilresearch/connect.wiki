@@ -28,7 +28,7 @@
 
 #### Authorization Code Flow Example
 
-0. **OPTIONAL** Navigate to authorize endpoint (and redirect to signin if unauthenticated)
+0. **OPTIONAL** Navigate to authorize endpoint
 
         GET /authorize?
           response_type=code
@@ -102,7 +102,7 @@
 
 #### Implicit Flow Example
 
-0. OPTIONAL Navigate to authorize endpoint (and redirect to signin if unauthenticated)
+0. OPTIONAL Navigate to authorize endpoint
 
         GET /authorize?
           response_type=idtoken%20token
