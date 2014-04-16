@@ -12,7 +12,7 @@ Applications within the same security realm as an authorization server (trusted 
 
 ### Third Party Authorization
 
-Anvil Connect can be used to provide third parties with API access. These scenarios require the user's explicit consent as part of the authorization flow. The relying party maintains its own user session.
+Applications outside the security realm of the authorization server (third party clients) can also be registered. Third party clients authenticate and obtain authorization in the same way as trusted clients, however, these scenarios require the user's explicit consent as part of the authorization flow. Third party clients maintain their own sessions via cookies or localStorage.
 
 * [[Password Authentication with Authorization Initiated by Third Party Client]]
 * [[Third Party Provider Authentication with Authorization Initiated by Third Party Client]]
