@@ -5,6 +5,7 @@ Anvil Connect supports a variety of authentication and authorization scenarios v
 * [[Installation]]
 * [[Generating server credentials (key pair)]]
 * [[Creating administrative credentials (user account)]]
+* [[Configuring Server Options]]
 
 ### Simple Authentication and Authorization
 
