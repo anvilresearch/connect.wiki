@@ -28,6 +28,7 @@
 
 #### Authorization Code Flow Example
 
+0. Register trusted client
 0. OPTIONAL Navigate to authorize endpoint (and redirect to signin if unauthenticated)
 1. Navigate or redirect to the signup view with an encoded target parameter
 2. Post email and password credentials to signup endpoint
@@ -38,6 +39,7 @@
 
 #### Implicit Flow Example
 
+0. Register trusted client
 0. OPTIONAL Navigate to authorize endpoint (and redirect to signin if unauthenticated)
 1. Navigate or redirect to the signup view with an encoded target parameter
 2. Post email and password credentials to signup endpoint
