@@ -19,6 +19,7 @@ Registration of trusted clients requires privileged credentials.
 * [[Simple Third Party Provider Registration]]
 * [[Simple Third Party Provider Authentication]]
 * [[Sign-in with Existing Session]]
+* [[Refreshing Expired Tokens]]
 
 ### Third Party Authorization
 
