@@ -24,9 +24,9 @@ Registration of trusted clients requires privileged credentials.
 Applications outside the security realm of the authorization server (third party clients) can also be registered. Third party clients authenticate and obtain authorization in the same way as trusted clients, however, these scenarios require the user's explicit consent as part of the authorization flow. Third party clients maintain their own sessions via cookies or localStorage.
 
 * [[Third Party Client Registration]]
-* [[~~Password Authentication with~~ Authorization Initiated by Third Party Client]]
-* [[~~Third Party Provider Authentication with Authorization Initiated by Third Party Client~~]]
-* [[~~Third Party Provider Authorization with Existing User Initiated by Third Party Client~~]]
+* [[Password Authentication with Authorization Initiated by Third Party Client]]
+* ~~[[Third Party Provider Authentication with Authorization Initiated by Third Party Client]]~~
+* ~~[[Third Party Provider Authorization with Existing User Initiated by Third Party Client]]~~
 
 ### Single Sign-On
 
