@@ -170,6 +170,7 @@
 7. OP creates user account and stores third party security tokens
 
 8. OP issues security tokens and redirects to RP
+
         HTTP/1.1 302 Found
         Location: https://client.example.org/cb#
           access_token=SlAV32hkKG
