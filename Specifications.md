@@ -18,6 +18,8 @@ Registration of trusted clients requires privileged credentials.
 * [[Simple Password Authentication]]
 * [[Simple Third Party Provider Registration]]
 * [[Simple Third Party Provider Authentication]]
+* [[Sign-in to Existing User Account with Different Provider]]
+* [[Authorize User Account with Additional Providers]]
 * [[Sign-in with Existing OP Session]]
 * [[Refreshing Expired Tokens]]
 
