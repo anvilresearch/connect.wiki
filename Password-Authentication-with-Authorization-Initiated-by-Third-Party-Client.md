@@ -35,7 +35,7 @@
 1. User arrives at OP `/authorize` endpoint by User-Agent request or redirect
 
         GET /authorize?
-          response_type=id_token%20token
+          response_type=code
           &client_id=s6BhdRkqt3
           &redirect_uri=https%3A%2F%2Fclient.example.org%2Fcb
           &scope=openid%20profile
