@@ -115,6 +115,9 @@
              XUVrWOLrLl0nx7RkKU8NXNHq-rvKMzqg"
           }
 
+          // NOTE: We can pass along third party access tokens in this response.
+
+
 11. RP establishes client-local session
 
 
