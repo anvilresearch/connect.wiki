@@ -72,16 +72,23 @@
 
 6. OP verifies security tokens
 
-7. OP creates user account and stores third party security tokens
+7. OP requests profile from third party provider (userinfo)
 
-8. OP issues Authorization Code
+        GET /userinfo HTTP/1.1
+        Host: accounts.google.com
+        Content-Type: application/x-www-form-urlencoded
+        Authorization: Bearer THIRD.PARTY.ACCESS.TOKEN
+
+8. OP creates user account and stores third party security tokens
+
+9. OP issues Authorization Code
 
         HTTP/1.1 302 Found
         Location: https://client.example.org/cb?
           code=YbYS6WxSbIASplxlOBeZQQ
           &state=af0ifjsldkj
 
-9. RP requests security tokens
+10. RP requests security tokens
 
         POST /token HTTP/1.1
         Host: server.example.com
@@ -91,7 +98,7 @@
           &redirect_uri=https%3A%2F%2Fclient.example.org%2Fcb
 
 
-10. OP issues security tokens
+11. OP issues security tokens
 
         HTTP/1.1 200 OK
         Content-Type: application/json
@@ -118,7 +125,7 @@
           // NOTE: We can pass along third party access tokens in this response.
 
 
-11. RP establishes client-local session
+12. RP establishes client-local session
 
 
 #### Implicit Flow Example
@@ -184,4 +191,3 @@
 
 
 #### Hybrid Flow Example
-
