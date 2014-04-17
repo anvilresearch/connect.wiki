@@ -38,6 +38,10 @@
           &state=af0ifjsldkj
           &nonce=n-0S6_WzA2Mj HTTP/1.1
         Host: server.example.com 
+        
+        NOTE: We could employ an optional "signin_method" parameter to indicate 
+              the third party provider a user wishes to sign in with. Then we skip 
+              step 2. 
 
 2. OP validates parameters and optionally redirects to /signin endpoint 
 
