@@ -52,6 +52,7 @@
 3. OP initiates authentication via third party provider
 
         // AUTH REQ SPECIFICS DEPEND ON PROVIDER REQUIREMENTS
+        // SHOULD USE AUTHORIZATION CODE FLOW WHERE POSSIBLE
 
 4. Third party provider issues authorization code and redirects to OP callback endpoint
 
