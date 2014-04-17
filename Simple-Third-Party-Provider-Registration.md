@@ -123,6 +123,63 @@
 
 #### Implicit Flow Example
 
+1. User arrives at OP /authorize endpoint by User-Agent request or redirect
+
+        GET /authorize?
+          response_type=id_token%20token
+          &client_id=s6BhdRkqt3
+          &redirect_uri=https%3A%2F%2Fclient.example.org%2Fcb
+          &scope=openid%20profile
+          &state=af0ifjsldkj
+          &nonce=n-0S6_WzA2Mj
+          &provider=THIRD.PARTY.PROVIDER.IDENTIFIER HTTP/1.1
+        Host: server.example.com 
+        
+        NOTE: We could employ an optional "provider" parameter to indicate 
+              the third party provider a user wishes to sign in with. Then we skip 
+              step 2. 
+
+2. OP validates parameters and optionally redirects to /signin endpoint 
+
+        GET /signin?target=BASE64URL_ENCODED_AUTH_REQUEST HTTP/1.1
+        Host: server.example.com 
+
+3. OP initiates authentication via third party provider
+
+        // AUTH REQ SPECIFICS DEPEND ON PROVIDER REQUIREMENTS
+        // SHOULD USE AUTHORIZATION CODE FLOW WHERE POSSIBLE
+
+4. Third party provider issues authorization code and redirects to OP callback endpoint
+
+        HTTP/1.1 302 Found
+        Location: https://server.example.com/cb?
+          code=SplxlOBeZQQYbYS6WxSbIA
+          &state=af0ifjsldkj
+
+5. OP requests security tokens from third party provider
+
+        POST /token HTTP/1.1
+        Host: accounts.google.com
+        Content-Type: application/x-www-form-urlencoded
+        Authorization: Basic czZCaGRSa3F0MzpnWDFmQmF0M2JW
+        grant_type=authorization_code&code=SplxlOBeZQQYbYS6WxSbIA
+          &redirect_uri=https%3A%2F%server.example.com%2Fcb
+
+6. OP verifies security tokens
+
+7. OP creates user account and stores third party security tokens
+
+8. OP issues security tokens and redirects to RP
+        HTTP/1.1 302 Found
+        Location: https://client.example.org/cb#
+          access_token=SlAV32hkKG
+          &token_type=bearer
+          &id_token=eyJ0 ... NiJ9.eyJ1c ... I6IjIifX0.DeWt4Qu ... ZXso
+          &expires_in=3600
+          &state=af0ifjsldkj
+
+9. RP establishes client-local session
+
 
 
 #### Hybrid Flow Example
