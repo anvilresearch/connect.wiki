@@ -6,3 +6,7 @@
     When I choose to sign in
     Then I should be redirected to the RP
      And I should be authenticated
+
+#### QUESTIONS
+
+* How is this scenario affected by eliminating server sessions and pushing them to the browser?
