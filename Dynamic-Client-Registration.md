@@ -13,7 +13,12 @@
     }
 
 #### Registration Response
-
+    
+    HTTP/1.1 201 Created            
+    cache-control: no-store
+    pragma: no-cache
+    content-type: application/json
+    
     {
       "client_id":"e090a523-2ea8-43c8-b012b58ae60ce25d",
       "client_name":"Example",
