@@ -23,8 +23,9 @@ A user that wishes to sign in via a third party provider or to connect its third
 
 ### Obtaining Consent
 
-After a user is authenticated, the authorization server may prompt for explicit consent.
+After a user is authenticated, the authorization server may prompt the user for explicit consent before redirecting to the client's `redirect_uri`. 
 
+NOTE: With `trusted` clients, user consent is implied and the scope of authorization is predetermined.
 
 ### Authorization Response
 
@@ -34,3 +35,4 @@ Web server and browser-based clients must implement a "callback" function that i
 ### Exchanging Authorization Codes for Tokens
 
 
+### Client Sessions
