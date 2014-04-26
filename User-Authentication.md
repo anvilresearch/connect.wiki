@@ -11,7 +11,9 @@ In addition, server clients are required to authenticate with the client access 
 
 #### /authorize
 
-Use the `/authorize` endpoint to initiate authentication flows. Users that do not have an authenticated session with the authorization server will be redirected to `/signin`.
+Use the `/authorize` endpoint to initiate authentication flows. Users that do not have an authenticated session with the authorization server will be redirected to `/signin`. HTTP `GET` and `POST` methods are supported at this endpoint.
+
+##### GET
 
     GET /authorize
       ?response_type=code
@@ -20,6 +22,7 @@ Use the `/authorize` endpoint to initiate authentication flows. Users that do no
       &scope=openid+profile HTTP/1.1
     Host: your.authorization.server
 
+##### POST
 
     POST /token HTTP/1.1
     Host: your.authorization.server
