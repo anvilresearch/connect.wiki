@@ -44,7 +44,7 @@
 
     {
       "client_id":"e090a523-2ea8-43c8-b012-b58ae60ce25d",
-      "client_name":"UPDATED EXAMPLE",
+      "client_name":"Example",
       "application_type":"web",
       "redirect_uris":["https://example.com/callback"],
       "client_id_issued_at":1398534329550,
