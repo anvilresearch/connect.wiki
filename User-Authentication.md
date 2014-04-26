@@ -57,7 +57,11 @@ A user that wishes to sign in via a third party provider or to connect its third
       &client_id=875546373988.apps.googleusercontent.com
 
 
+### Third Party Authorization Callback
 
+#### /connect/:provider/callback
+
+This endpoint receives authorization results from third party providers and completes client authorization.
 
 ### Obtaining Consent
 
