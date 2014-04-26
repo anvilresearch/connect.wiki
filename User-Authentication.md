@@ -29,6 +29,24 @@ Clients can also direct users to the `/signin` or `/signup` endpoint. Once a use
 
 A user that wishes to sign in via a third party provider or to connect its third party account to an existing account on the authorization server can be directed to the `/connect/:provider` endpoint. Supported third party providers must be configured in advance.
 
+    GET /connect/google
+      ?response_type=code
+      &client_id=3ae09536-db18-4de8-a68d-6539459702f0
+      &redirect_uri=http%3A%2F%2F127.0.0.1%2Fcallback
+      &scope=openid+profile HTTP/1.1
+    Host: your.authorization.server
+
+    HTTP/1.1 302 Moved Temporarily
+    location: https://accounts.google.com/o/oauth2/auth
+      ?response_type=code
+      &redirect_uri=http%3A%2F%2F127.0.0.1%3A3000%2Fconnect%2Fgoogle%2Fcallback
+      &scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile%20...
+      &state=62caa29cd38f50327f62
+      &client_id=875546373988.apps.googleusercontent.com
+
+
+
+
 ### Obtaining Consent
 
 After a user is authenticated, the authorization server may prompt the user for explicit consent before redirecting to the client's `redirect_uri`. 
