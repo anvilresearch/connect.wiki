@@ -1,6 +1,13 @@
 ### Authorization Endpoints
 
-Anvil Connect provides four authorization endpoints that can be used to obtain security tokens. Registered clients can choose among them according to their requirements. Each of the endpoints requires a set of valid OpenID Connect parameters:
+Anvil Connect provides four endpoints that can be used to initiate authorization and obtain security tokens.
+
+* `/authorize`
+* `/signin`
+* `/signup`
+* `/connect/:provider`
+
+Registered clients can choose among them according to their requirements. Each of the endpoints requires a set of valid OpenID Connect parameters:
 
 * `response_type` determines the type of authorization flow
 * `redirect_uri` is the client's callback endpoint
