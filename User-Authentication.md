@@ -71,9 +71,13 @@ Web server and browser-based clients must implement a "callback" function that i
 
 ### Exchanging Authorization Codes for Tokens
 
+#### Token Request
+
     POST /token HTTP/1.1
     Host: your.authorization.server
     Content-type: application/json
+
+#### Token Response
 
     HTTP/1.1 200 OK
     cache-control: no-store
