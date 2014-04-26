@@ -1,0 +1,36 @@
+### Authorization Endpoints
+
+Anvil Connect provides four authorization endpoints that can be used to obtain security tokens. Registered clients can choose among them according to their requirements. Each of the endpoints requires a set of valid OpenID Connect parameters:
+
+* `response_type` determines the type of authorization flow
+* `redirect_uri` is the client's callback endpoint
+* `client_id` is the client's id
+* `scope` specifies the scope of the authorization token that may be issued
+
+In addition, server clients are required to authenticate with the client access token provided by the client registration endpoint.
+
+#### /authorize
+
+Use the `/authorize` endpoint to initiate authentication flows. Users that do not have an authenticated session with the authorization server will be redirected to `/signin`.
+
+#### /signin and /signup
+
+Clients can also direct users to the `/signin` or `/signup` endpoint. Once a user has established an authenticated session by signing in or signing up, these endpoints will behave the same as `/authorize`.
+
+#### /connect/:provider
+
+A user that wishes to sign in via a third party provider or to connect its third party account to an existing account on the authorization server can be directed to the `/connect/:provider` endpoint. Supported third party providers must be configured in advance.
+
+### Obtaining Consent
+
+After a user is authenticated, the authorization server may prompt for explicit consent.
+
+
+### Authorization Response
+
+Web server and browser-based clients must implement a "callback" function that is invoked by visiting a URI at the client. This callback will receive authorization codes, security tokens and error messages.
+
+
+### Exchanging Authorization Codes for Tokens
+
+
