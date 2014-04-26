@@ -21,6 +21,15 @@ Use the `/authorize` endpoint to initiate authentication flows. Users that do no
     Host: your.authorization.server
 
 
+    POST /token HTTP/1.1
+    Host: your.authorization.server
+      
+    response_type=code
+    &client_id=3ae09536-db18-4de8-a68d-6539459702f0
+    &redirect_uri=http%3A%2F%2F127.0.0.1%2Fcallback
+    &scope=openid+profile
+
+
 #### /signin and /signup
 
 Clients can also direct users to the `/signin` or `/signup` endpoint. Once a user has established an authenticated session by signing in or signing up, these endpoints will behave the same as `/authorize`.
