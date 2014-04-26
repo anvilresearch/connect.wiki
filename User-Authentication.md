@@ -13,6 +13,14 @@ In addition, server clients are required to authenticate with the client access 
 
 Use the `/authorize` endpoint to initiate authentication flows. Users that do not have an authenticated session with the authorization server will be redirected to `/signin`.
 
+    GET /authorize
+      ?response_type=code
+      &client_id=3ae09536-db18-4de8-a68d-6539459702f0
+      &redirect_uri=http%3A%2F%2F127.0.0.1%2Fcallback
+      &scope=openid+profile HTTP/1.1
+    Host: your.authorization.server
+
+
 #### /signin and /signup
 
 Clients can also direct users to the `/signin` or `/signup` endpoint. Once a user has established an authenticated session by signing in or signing up, these endpoints will behave the same as `/authorize`.
@@ -26,6 +34,16 @@ A user that wishes to sign in via a third party provider or to connect its third
 After a user is authenticated, the authorization server may prompt the user for explicit consent before redirecting to the client's `redirect_uri`. 
 
 NOTE: With `trusted` clients, user consent is implied and the scope of authorization is predetermined.
+
+    HTTP/1.1 302 Moved Temporarily
+    location: /authorize
+      ?response_type=code
+      &client_id=3ae09536-db18-4de8-a68d-6539459702f0
+      &redirect_uri=http%3A%2F%2F127.0.0.1%2Fcallback
+      &scope=openid+profile
+
+
+
 
 ### Authorization Response
 
