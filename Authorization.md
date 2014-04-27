@@ -111,11 +111,19 @@ Web server and browser-based clients must implement a "callback" function that i
 
 ### Exchanging Authorization Codes for Tokens
 
+Clients exchanging authorization codes for security tokens at the `/token` endpoint must provide their registration access token in the `Authorization` header.
+
 #### Token Request
 
     POST /token HTTP/1.1
     Host: your.authorization.server
-    Content-type: application/json
+    Content-Type: application/x-www-form-urlencoded
+    Authorization: Bearer eyJ***iJ9.eyJ***1fQ.aFh***0Jn
+
+    grant_type=authorization_code
+    &code=SplxlOBeZQQYbYS6WxSbIA
+    &redirect_uri=https%3A%2F%2Fclient.example.org%2Fcb
+
 
 #### Token Response
 
