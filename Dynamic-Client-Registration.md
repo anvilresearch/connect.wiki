@@ -4,7 +4,6 @@
 
     POST /register HTTP/1.1
     Content-Type: application/json
-    Accept: application/json
     Host: your.authorization.server
 
     {
