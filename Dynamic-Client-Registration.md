@@ -15,6 +15,8 @@ The body of a client registration request may contain any of the metadata values
 
 #### Registration Response
     
+In addition to client metadata, the registration response contains a `registration_client_uri` specifying the configuration endpoint for this client, and a `registration_access_token` which must be used as a bearer token per [RFC6750](http://tools.ietf.org/html/rfc6750) to access that resource.
+
     HTTP/1.1 201 Created            
     cache-control: no-store
     pragma: no-cache
