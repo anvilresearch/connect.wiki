@@ -14,8 +14,6 @@ Registered clients can choose among them according to their requirements. Each o
 * `client_id` is the client's id
 * `scope` specifies the scope of the authorization token that may be issued
 
-In addition, server clients are required to authenticate with the client access token provided by the client registration endpoint.
-
 #### /authorize
 
 Use the `/authorize` endpoint to initiate authentication flows. Users that do not have an authenticated session with the authorization server will be redirected to `/signin`. HTTP `GET` and `POST` methods are supported at this endpoint.
