@@ -7,7 +7,7 @@
     Host: your.authorization.server
 
     {
-      "client_name":"YOUR APP",
+      "client_name":"Triangular Pretzel",
       "redirect_uris":["https://example.com/callback"]
     }
 
@@ -59,7 +59,7 @@
     Content-type: application/json
 
     {
-      "client_name":"UPDATED EXAMPLE"
+      "client_name":"Perpendicular Parallels"
     }
 
 #### Client Update Response
@@ -69,7 +69,7 @@
 
     {
       "client_id":"e090a523-2ea8-43c8-b012-b58ae60ce25d",
-      "client_name":"UPDATED EXAMPLE",
+      "client_name":"Perpendicular Parallels",
       "application_type":"web",
       "redirect_uris":["https://example.com/callback"],
       "client_id_issued_at":1398534329550,
