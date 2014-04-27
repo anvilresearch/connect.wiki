@@ -42,6 +42,25 @@ Use the `/authorize` endpoint to initiate authentication flows. Users that do no
 
 Clients can also direct users to the `/signin` or `/signup` endpoint. Once a user has established an authenticated session by signing in or signing up, these endpoints will behave the same as `/authorize`.
 
+##### GET /signin
+
+    GET /signin
+      ?response_type=code
+      &client_id=3ae09536-db18-4de8-a68d-6539459702f0
+      &redirect_uri=http%3A%2F%2F127.0.0.1%2Fcallback
+      &scope=openid+profile HTTP/1.1
+    Host: your.authorization.server
+
+##### GET /signup
+
+    GET /signup
+      ?response_type=code
+      &client_id=3ae09536-db18-4de8-a68d-6539459702f0
+      &redirect_uri=http%3A%2F%2F127.0.0.1%2Fcallback
+      &scope=openid+profile HTTP/1.1
+    Host: your.authorization.server
+
+
 #### /connect/:provider
 
 A user that wishes to sign in via a third party provider or to connect its third party account to an existing account on the authorization server can be directed to the `/connect/:provider` endpoint. Supported third party providers must be configured in advance.
