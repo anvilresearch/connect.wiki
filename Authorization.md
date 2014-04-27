@@ -63,7 +63,7 @@ Clients can also direct users to the `/signin` or `/signup` endpoint. Once a use
 
 #### /connect/:provider
 
-A user that wishes to sign in via a third party provider or to connect its third party account to an existing account on the authorization server can be directed to the `/connect/:provider` endpoint. Supported third party providers must be configured in advance.
+A user that wishes to sign in via a third party provider or to connect its third party account to an existing authenticated user account on the authorization server can be directed to the `/connect/:provider` endpoint. Supported third party providers must be configured in advance.
 
     GET /connect/google
       ?response_type=code
