@@ -2,6 +2,8 @@
 
 #### Registration Request
 
+The body of a client registration request may contain any of the metadata values specified in [OpenID Connect Dynamic Client Registration 1.0](http://openid.net/specs/openid-connect-registration-1_0.html), [Section 2. Client Metadata](http://openid.net/specs/openid-connect-registration-1_0.html#ClientMetadata). Values not understood by the server are ignored. Only a valid `redirect_uris` value is required.
+
     POST /register HTTP/1.1
     Content-Type: application/json
     Host: your.authorization.server
