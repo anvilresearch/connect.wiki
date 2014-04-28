@@ -1,6 +1,6 @@
 ### Authorization Endpoints
 
-Anvil Connect provides four endpoints that can be used to initiate authorization and obtain security tokens.
+The authorization code flow is used by server-based clients. Anvil Connect provides four endpoints that can be used to initiate authorization and obtain security tokens.
 
 * `/authorize`
 * `/signin`
