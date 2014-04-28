@@ -1,4 +1,4 @@
 * [[Dynamic Client Registration]]
-* [[Authorization]]
+* [[Authorization Code Flow]]
 * [[UserInfo]]
 * [[Access Token Verification]]
