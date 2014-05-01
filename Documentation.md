@@ -1,3 +1,4 @@
+* [[Discovery]]
 * [[Dynamic Client Registration]]
 * Authentication and Authorization
   * [[Authorization Code Flow]]
