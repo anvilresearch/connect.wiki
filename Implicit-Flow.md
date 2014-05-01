@@ -113,7 +113,7 @@ NOTE: With `trusted` clients, user consent is implied and the scope of authoriza
 
     HTTP/1.1 302 Moved Temporarily
     location: /authorize
-      ?access_token=a04c32ee026c34083eb4
+      #access_token=a04c32ee026c34083eb4
       &token_type=Bearer
       &expires_in=3600
       &refresh_token=ad1471cad022efd5839b
