@@ -8,11 +8,11 @@
 #### Response
 
     {
-      "issuer":"https://accounts.anvil.io",
-      "authorization_endpoint":"https://accounts.anvil.io/authorize",
-      "token_endpoint":"https://accounts.anvil.io/token",
-      "userinfo_endpoint":"https://accounts.anvil.io/userinfo",
-      "registration_endpoint":"https://accounts.anvil.io/register",
+      "issuer":"https://your.authorization.server",
+      "authorization_endpoint":"https://your.authorization.server/authorize",
+      "token_endpoint":"https://your.authorization.server/token",
+      "userinfo_endpoint":"https://your.authorization.server/userinfo",
+      "registration_endpoint":"https://your.authorization.server/register",
       "scopes_supported":["openid","profile"],
       "response_types_supported":["code","id_token token"],
       "subject_types_supported":["public"],
