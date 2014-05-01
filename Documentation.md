@@ -3,5 +3,6 @@
   * [[Authorization Code Flow]]
   * [[Implicit Flow]]
   * [[Hybrid Flow]]
+  * [[Refreshing Tokens]]
 * [[UserInfo]]
 * [[Access Token Verification]]
