@@ -22,7 +22,7 @@ Use the `/authorize` endpoint to initiate authentication flows. Users that do no
 ##### GET
 
     GET /authorize
-      ?response_type=code
+      ?response_type=id_token%20token
       &client_id=3ae09536-db18-4de8-a68d-6539459702f0
       &redirect_uri=http%3A%2F%2F127.0.0.1%2Fcallback
       &scope=openid+profile
@@ -34,7 +34,7 @@ Use the `/authorize` endpoint to initiate authentication flows. Users that do no
     POST /token HTTP/1.1
     Host: your.authorization.server
       
-    response_type=code
+    response_type=id_token%20token
     &client_id=3ae09536-db18-4de8-a68d-6539459702f0
     &redirect_uri=http%3A%2F%2F127.0.0.1%2Fcallback
     &scope=openid+profile
@@ -48,7 +48,7 @@ Clients can also direct users to the `/signin` or `/signup` endpoint. Once a use
 ##### GET /signin
 
     GET /signin
-      ?response_type=code
+      ?response_type=id_token%20token
       &client_id=3ae09536-db18-4de8-a68d-6539459702f0
       &redirect_uri=http%3A%2F%2F127.0.0.1%2Fcallback
       &scope=openid+profile
@@ -58,7 +58,7 @@ Clients can also direct users to the `/signin` or `/signup` endpoint. Once a use
 ##### GET /signup
 
     GET /signup
-      ?response_type=code
+      ?response_type=id_token%20token
       &client_id=3ae09536-db18-4de8-a68d-6539459702f0
       &redirect_uri=http%3A%2F%2F127.0.0.1%2Fcallback
       &scope=openid+profile
@@ -72,7 +72,7 @@ Clients can also direct users to the `/signin` or `/signup` endpoint. Once a use
 A user that wishes to sign in via a third party provider or to connect a third party account to their existing account on the authorization server can be directed to the `/connect/:provider` endpoint. Supported third party providers must be configured in advance.
 
     GET /connect/google
-      ?response_type=code
+      ?response_type=id_token%20token
       &client_id=3ae09536-db18-4de8-a68d-6539459702f0
       &redirect_uri=http%3A%2F%2F127.0.0.1%2Fcallback
       &scope=openid+profile
@@ -102,7 +102,7 @@ NOTE: With `trusted` clients, user consent is implied and the scope of authoriza
 
     HTTP/1.1 302 Moved Temporarily
     location: /authorize
-      ?response_type=code
+      ?response_type=id_token%20token
       &client_id=3ae09536-db18-4de8-a68d-6539459702f0
       &redirect_uri=http%3A%2F%2F127.0.0.1%2Fcallback
       &scope=openid+profile
