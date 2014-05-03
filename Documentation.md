@@ -1,3 +1,11 @@
+### [[Install]]
+
+### [[Configure]]
+
+### [[Integrate]]
+
+### HTTP API
+
 * [[Discovery]]
 * [[Dynamic Client Registration]]
 * Authentication and Authorization
@@ -7,3 +15,5 @@
   * [[Refreshing Tokens]]
 * [[UserInfo]]
 * [[Access Token Verification]]
+
+### Contribute
