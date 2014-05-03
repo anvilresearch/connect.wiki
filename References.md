@@ -99,3 +99,4 @@ Distributed Role-Based Access Control
 #### Known Third-Party Security Bugs & Vulnerabilities
 
 * [Heartbleed](http://heartbleed.com/)
+* [Covert Redirect](http://tetraph.com/covert_redirect/oauth2_openid_covert_redirect.html) [HN Discussion](https://news.ycombinator.com/item?id=7685677)
