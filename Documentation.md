@@ -1,10 +1,8 @@
-### [[Install]]
+### Install
 
 ### Configure
 
 * [[Client Registration Settings]]
-
-### [[Integrate]]
 
 ### HTTP API
 
@@ -18,4 +16,9 @@
 * [[UserInfo]]
 * [[Access Token Verification]]
 
-### [[Contribute]]
+### Client Libraries
+
+* ...
+
+### Contribute
+
