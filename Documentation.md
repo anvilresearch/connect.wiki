@@ -1,6 +1,8 @@
 ### [[Install]]
 
-### [[Configure]]
+### Configure
+
+* [[Client Registration Settings]]
 
 ### [[Integrate]]
 
