@@ -1,6 +1,5 @@
 
-
-Default Scope Definitions
+#### Default Scope Definitions
 
 * **openid** – View your identity
 * **profile** – View your basic account info
@@ -8,7 +7,7 @@ Default Scope Definitions
 * **realm** – Administer the security realm
 
 
-Default Roles
+#### Default Roles
 
 * All users
   * openid
