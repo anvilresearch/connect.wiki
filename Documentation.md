@@ -3,6 +3,7 @@
 ### Configure
 
 * [[Client Registration Settings]]
+* [[User Roles and Scope]]
 
 ### HTTP API
 
