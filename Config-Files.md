@@ -18,7 +18,7 @@
 <dd>object containing paths to the server's <code>public</code> and <code>private</code> keys</dd>
 
 <dt>redis</dt>
-<dd>object containing Redis client configuration details.</dd>
+<dd>object containing Redis server <code>url</code> and <code>auth</code> parameters.</dd>
 
 </dl>
 
