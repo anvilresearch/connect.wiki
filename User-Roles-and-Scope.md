@@ -1,3 +1,12 @@
+Anvil Connect implements Role-Based Access Control using OAuth 2.0 style "scope" as permissions. A role is associated with one or more scopes. A user can be assigned one or more roles. When a client refers a user to the authorization server to authenticate, a scope determination is made based on:
+
+1. scope requested by the client
+2. scope defined for the authorization server
+3. scope available to every user by default (e.g., `openid`, `profile`)
+4. scope available to a user via role assignments
+
+If a client requests scope that is not authorized for the user and the authorization request is otherwise successful, the scope of the issued token will be downgraded to match the user's permissions.
+
 
 #### Default Scope Definitions
 
