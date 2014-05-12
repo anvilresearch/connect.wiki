@@ -3,6 +3,7 @@
 ### Configure
 
 * [[Config Files]]
+* [[Initialize Database]]
 * [[Client Registration Settings]]
 * [[User Roles and Scope]]
 * [[Assigning User Roles]]
