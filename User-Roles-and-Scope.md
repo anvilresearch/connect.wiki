@@ -8,23 +8,27 @@ Anvil Connect implements Role-Based Access Control using OAuth 2.0 style "scope"
 If a client requests scope that is not authorized for the user and the authorization request is otherwise successful, the scope of the issued token will be downgraded to match the user's permissions.
 
 
-#### Default Scope Definitions
+#### Standard Scope Definitions
+
+Some scopes are available to all users by default.
 
 * **openid** – View your identity
 * **profile** – View your basic account info
-* **client** – Register clients
+
+In addition, Anvil Connect defines scope that may be required for certain API operations.
+
+* **client** – Register and configure clients
 * **realm** – Administer the security realm
 
 
-#### Default Roles
+#### Standard Role Definitions
 
-* All users
-  * openid
-  * profile
+Users can gain permissions through role assignment. Anvil Connect defines two standard roles with associated scope.
 
 * **authority**
   * realm
 
 * **developer**
   * client
+
 
