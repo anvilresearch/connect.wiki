@@ -25,10 +25,10 @@ In addition, Anvil Connect defines scope that may be required for certain API op
 
 Users can gain permissions through role assignment. Anvil Connect defines two standard roles with associated scope.
 
-* **authority**
+* **authority** – this role should only be assigned to the operator(s) of the authorization server 
   * realm
 
-* **developer**
+* **developer** – this role can be assigned to users who may register clients
   * client
 
 
