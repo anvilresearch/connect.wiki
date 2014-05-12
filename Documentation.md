@@ -2,8 +2,10 @@
 
 ### Configure
 
+* [[Config Files]]
 * [[Client Registration Settings]]
 * [[User Roles and Scope]]
+* [[Assigning User Roles]]
 
 ### HTTP API
 
