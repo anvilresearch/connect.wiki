@@ -22,7 +22,9 @@
 
 ### Client Libraries
 
-* ...
+* Node.js
+  * [Passport OpenID Connect](https://github.com/jaredhanson/passport-openidconnect)
+  * [Anvil Connect Nodejs](https://github.com/christiansmith/anvil-connect-nodejs)
 
 ### Contribute
 
