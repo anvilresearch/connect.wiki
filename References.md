@@ -53,6 +53,9 @@
 * [Symmetric Cryptography in Javascript (pdf)](http://bitwiseshiftleft.github.io/sjcl/acsac.pdf)
 * [crypto-js](https://code.google.com/p/crypto-js/)
 * [Understanding JavaScript Cryptography using Stanford Javascript Crypto Library](http://stackoverflow.com/questions/15219892/understanding-javascript-cryptography-using-stanford-javascript-crypto-library)
+* **W3C** [Web Cryptography API](http://www.w3.org/TR/WebCryptoAPI/)
+* [What's wrong with in-browser cryptography?](http://tonyarcieri.com/whats-wrong-with-webcrypto)
+* [The anatomy of a bad idea](http://blog.cryptographyengineering.com/2012/12/the-anatomy-of-bad-idea.html)
 * http://en.wikipedia.org/wiki/PBKDF2
 * [Javascript Cryptography Considered Harmful](http://www.matasano.com/articles/javascript-cryptography/)
 * [The Matasano Crypto Challenges](http://www.matasano.com/articles/crypto-challenges/)
