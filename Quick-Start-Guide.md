@@ -2,32 +2,34 @@
 
 0. Install CLI
 
-       $ npm install -g anvil-connect
+       `$ npm install -g anvil-connect`
 
 1. Generate a deployment repository
 
-       $ nv init deployment
+       `$ nv init deployment`
 
 2. Install npm dependencies
 
-       $ npm install
+       `$ npm install`
 
 3. Configure environments (optional)
 
-       {}
+       `{}`
 
 4. Initialize development database
 
-       $ nv init db
+       `$ nv init db`
 
 5. Create a privileged user
 
+       ```
        $ open <authorization-uri>
        $ nv assign <email> authority
+       ```
 
 6. Run the server
 
-       $ node server.js
+       `$ node server.js`
 
 7. Customize the server
 
