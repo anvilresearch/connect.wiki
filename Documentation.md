@@ -32,6 +32,8 @@ This will create a deployment repository that looks something like this:
     └── signup.jade
 ```
 
+Anvil Connect aims to be easily customizable. Using a deployment repository allows you to serve your own static assets, customize views (HTML templates), manage dependencies and keep your configuration under version control.
+
 ### Configure
 
 * [[Config Files]]
@@ -39,6 +41,7 @@ This will create a deployment repository that looks something like this:
 * [[Client Registration Settings]]
 * [[User Roles and Scope]]
 * [[Assigning User Roles]]
+* [[Logging]]
 
 ### Customize
 
