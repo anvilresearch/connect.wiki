@@ -41,11 +41,11 @@
 3. Set key pair environment variables
 4. Configure production environment
 
-       {}
+       `{}`
 
 5. Deploy
 
-       $ modulus deploy
+       `$ modulus deploy`
 
-```bash
+
 
