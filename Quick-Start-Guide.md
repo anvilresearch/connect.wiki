@@ -38,7 +38,13 @@
 
 1. Complete development steps
 2. Create a project on modulus
-3. Set key pair environment variables
+3. Set key pair environment variables. Copy `keys/private.pem` to the `ANVIL_CONNECT_PRIVATE_KEY` environment variable. Copy `keys/public.pem` to the `ANVIL_CONNECT_PUBLIC_KEY` variable.
+
+   ```bash
+   $ nv copy keys/private.pem
+   $ nv copy keys/public.pem
+   ```
+
 4. Configure production environment
 
        `{}`
