@@ -1,5 +1,15 @@
 ### Install
 
+```bash
+$ npm install -g anvil-connect
+```
+
+### Generate Deployment Respository
+
+```bash
+$ nv init deployment
+```
+
 ### Configure
 
 * [[Config Files]]
@@ -7,6 +17,10 @@
 * [[Client Registration Settings]]
 * [[User Roles and Scope]]
 * [[Assigning User Roles]]
+
+### CLI
+
+
 
 ### HTTP API
 
