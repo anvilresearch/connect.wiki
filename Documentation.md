@@ -54,6 +54,14 @@ To initialize a production database, run:
 $ NODE_ENV=production nv init db
 ```
 
+This will create default clients, roles, scopes and permissions necessary to operate the authorization server.
+
+#### Default Clients
+
+#### Default Roles
+
+#### Default Scopes
+
 ### Create an admin user
 
 The CLI will prompt you for your name, email and password. If you have an accessible `.gitconfig` file, default values with be provided. Just enter a new password and you'll be in business.
