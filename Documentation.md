@@ -131,6 +131,10 @@ $ nv rm <user|client|role|scope> <_id|email>
 // RBAC management
 $ nv assign <email> <role>
 $ nv revoke <email> <role>
+
+// Copy authorization URI for a registered client to the clipboard
+// (for developer convenience)
+$ nv uri
 ```
 ### HTTP API
 
