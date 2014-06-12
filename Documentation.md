@@ -91,8 +91,18 @@ $ nv assign smith@anvil.io authority
 
 ### CLI
 
+The `nv` command aims to provide control over every aspect of your server. 
 
-
+```bash
+$ nv config                                               // View Configured OpenID Provider Metadata
+$ nv ls <user|client|role|scope>                          // List users, clients, roles, or scopes
+$ nv get <user|client|role|scope> <_id|email>             // Get a user, client, role, or scope
+$ nv add <user|client|role|scope> <json>                  // Add a user, client, role, or scope
+$ nv update <user|client|role|scope> <_id|email> <json>   // Update a user, client, role, or scope
+$ nv rm <user|client|role|scope> <_id|email>              // Remove a user, client, role, or scope
+$ nv assign <email> <role>                                // Assign a role to a user
+$ nv revoke <email> <role>                                // Revoke a role from a user
+```
 ### HTTP API
 
 * [[Discovery]]
