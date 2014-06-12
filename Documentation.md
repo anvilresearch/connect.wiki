@@ -56,8 +56,9 @@ $ NODE_ENV=production nv init db
 
 ### Create an admin user
 
+The CLI will prompt you for your name, email and password. If you have an accessible `.gitconfig` file, default values with be provided. Just enter a new password and you'll be in business.
+
 ```bash
-// create a user
 $ nv signup
 
 [?] Enter your full name: Christian Smith
@@ -69,7 +70,11 @@ $ nv signup
   _id: '7560e558-d6fa-45c9-ad88-37f11777aac5',
   created: 1402546195408,
   modified: 1402546195408 }
+```
 
+To assign the `authority` role to your new user, run:
+
+```bash
 $ nv assign smith@anvil.io authority
 ```
 
