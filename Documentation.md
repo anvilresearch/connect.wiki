@@ -86,6 +86,22 @@ To assign the `authority` role to your new user, run:
 $ nv assign smith@anvil.io authority
 ```
 
+### Run Anvil Connect
+
+Run the authorization server in `development` mode:
+
+```bash
+$ node server.js
+// or
+$ npm start
+```
+
+To run the server in production, set `NODE_ENV`:
+
+```bash
+$ NODE_ENV=production node server.js
+```
+
 ### Configure
 
 * [[Config Files]]
