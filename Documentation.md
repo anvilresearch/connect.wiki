@@ -92,7 +92,7 @@ Run the authorization server in `development` mode:
 
 ```bash
 $ node server.js
-// or
+# or
 $ npm start
 ```
 
@@ -118,24 +118,24 @@ $ NODE_ENV=production node server.js
 The `nv` command aims to provide control over every aspect of your server. 
 
 ```bash
-// View Configured OpenID Provider Metadata
+# View Configured OpenID Provider Metadata
 $ nv config
 
-// CRUD for users, clients, roles, and scopes               
+# CRUD for users, clients, roles, and scopes               
 $ nv ls <user|client|role|scope>
 $ nv get <user|client|role|scope> <_id|email>
 $ nv add <user|client|role|scope> <json>
 $ nv update <user|client|role|scope> <_id|email> <json>
 $ nv rm <user|client|role|scope> <_id|email>
 
-// RBAC management
+# RBAC management
 $ nv assign <email> <role>
 $ nv revoke <email> <role>
 $ nv permit <role> <scope>
 $ nv forbid <role> <scope>
 
-// Copy authorization URI for a registered client to the clipboard
-// (for developer convenience)
+# Copy authorization URI for a registered client to the clipboard
+# (for developer convenience)
 $ nv uri
 ```
 ### HTTP API
