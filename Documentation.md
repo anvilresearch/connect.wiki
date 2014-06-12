@@ -4,7 +4,7 @@
 $ npm install -g anvil-connect
 ```
 
-### Generate Deployment Respository
+### Generate a Deployment Respository
 
 Run the following command in an empty directory.
 
@@ -33,6 +33,45 @@ This will create a deployment repository that looks something like this:
 ```
 
 Anvil Connect aims to be easily customizable. Using a deployment repository allows you to serve your own static assets, customize views (HTML templates), manage dependencies and keep your configuration under version control.
+
+### Install Dependencies
+
+```bash
+$ npm install
+```
+
+### Initialize Database
+
+Edit the config file for the environment you're preparing (development or production). To initialize your development database, run:
+
+```bash
+$ nv init db
+```
+
+To initialize a production database, run:
+
+```bash
+$ NODE_ENV=production nv init db
+```
+
+### Create an admin user
+
+```bash
+// create a user
+$ nv signup
+
+[?] Enter your full name: Christian Smith
+[?] Enter your email: smith@anvil.io
+[?] Create a new password: **********
+
+{ name: 'Christian Smith',
+  email: 'smith@anvil.io',
+  _id: '7560e558-d6fa-45c9-ad88-37f11777aac5',
+  created: 1402546195408,
+  modified: 1402546195408 }
+
+$ nv assign smith@anvil.io authority
+```
 
 ### Configure
 
