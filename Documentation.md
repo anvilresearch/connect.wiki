@@ -115,7 +115,14 @@ $ NODE_ENV=production node server.js
 
 ### CLI
 
-The `nv` command aims to provide control over every aspect of your server. 
+The `nv` command aims to provide control over every aspect of your server. You can use it by installing Anvil Connect globally via npm:
+
+```bash
+# Install CLI
+$ npm install -g anvil-connect
+```
+
+Once you've generated a deployment repository and initialized a database for your environment, the following commands are useful for operating the server.
 
 ```bash
 # View Configured OpenID Provider Metadata
