@@ -2,11 +2,69 @@
 
 Config files are named according to the NODE_ENV the server will run with. For <code>development</code>, the file should be named <code>config.development.json</code>. For <code>production</code>, the file should be named <code>config.production.json</code>.
 
-### Database
+All configuration files must define the issuer:
+
+```json
+{
+  "issuer": "http://localhost:3000"
+}
+```
+
+### Redis
+
+Anvil Connect requires access to a Redis server and uses the default host and port for a local instance. To use a remote Redis server, provide url and auth parameters.
+
+```json
+{
+  "issuer": "http://localhost:3000",
+  "redis": {
+    "url": "redis://HOST:PORT",
+    "auth": "PASSWORD"
+  }
+}
+```
 
 ### Providers
 
+Anvil Connect uses [Passport](http://passportjs.org/) for third party authentication. Enable a provider by including configuration required by Passport.
+
+```json
+{
+  //...
+  "providers": {
+    "google": {
+      "clientID": "<CLIENT_ID>",
+      "clientSecret": "<CLIENT_SECRET>",
+      "callbackURL": "https://<ISSUER>/connect/google/callback",
+      "passReqToCallback": true,
+      "scope": [
+        "https://www.googleapis.com/auth/userinfo.profile",
+        "https://www.googleapis.com/auth/userinfo.email"
+      ]
+    }
+  }
+}
+```
+
 ### Logging
+
+Anvil Connect uses [bucker](https://github.com/nlf/bucker) for logging. Any valid configuration parameters for bucker can be included in the "logger" parameter. For example:
+
+```json
+{
+  // ...
+  "logger": {
+    "console": {
+      "color": false
+    },
+    "syslog": {
+      "host": "localhost",
+      "port": 514,
+      "facility": 18
+    }
+  }
+}
+```
 
 ### All Parameters
 
@@ -16,7 +74,7 @@ Config files are named according to the NODE_ENV the server will run with. For <
 <dd>REQUIRED – fully qualified base uri of the authorization server; e.g., <code>https://accounts.anvil.io</code></dd>
 
 <dt>redis</dt>
-<dd>REQUIRED – An object containing Redis server <code>url</code> and <code>auth</code> parameters.</dd>
+<dd>OPTIONAL – An object containing Redis server <code>url</code> and <code>auth</code> parameters. Defaults to localhost on port 6379.</dd>
 
 <dt>client_registration</dt>
 <dd>OPTIONAL – type of client registration permitted by the server. This parameter can be set to <code>dynamic</code>, <code>token</code>, or <code>scoped</code>. It defaults to <code>scoped</code>.
