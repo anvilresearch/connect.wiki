@@ -1,3 +1,7 @@
+### Environments
+
+Config files are named according to the NODE_ENV the server will run with. For <code>development</code>, the file should be named <code>config.development.json</code>. For <code>production</code>, the file should be named <code>config.production.json</code>.
+
 ### Database
 
 ### Providers
@@ -69,9 +73,7 @@
 <dd></dd>
 </dl>
 
-### Environments
 
-Config files are named according to the NODE_ENV the server will run with. For <code>development</code>, the file should be named <code>config.development.json</code>. For <code>production</code>, the file should be named <code>config.production.json</code>.
 
 #### Example
 
