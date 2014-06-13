@@ -91,14 +91,18 @@ $ nv assign smith@anvil.io authority
 Run the authorization server in `development` mode:
 
 ```bash
+# Any of the following are equivalent
+$ nv serve
 $ node server.js
-# or
 $ npm start
 ```
 
 To run the server in production, set `NODE_ENV`:
 
 ```bash
+# Any of the following are equivalent
+$ nv serve --production
+$ node server.js -e production
 $ NODE_ENV=production node server.js
 ```
 
