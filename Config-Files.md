@@ -3,7 +3,7 @@
 <dl>
 
 <dt>issuer</dt>
-<dd>fully qualified base uri of the authorization server; e.g., <code>https://accounts.anvil.io</code></dd>
+<dd>REQUIRED – fully qualified base uri of the authorization server; e.g., <code>https://accounts.anvil.io</code></dd>
 
 <dt>client_registration</dt>
 <dd>type of client registration permitted by the server. This parameter can be set to <code>dynamic</code>, <code>token</code>, or <code>scoped</code>. It defaults to <code>scoped</code>.
@@ -12,13 +12,34 @@
 <dd>scope required to register a trusted client (defaults to <code>realm</code>)</dd>
 
 <dt>providers</dt>
-<dd>object containing configuration for signing in via third party providers.</dd>
+<dd>OPTIONAL – An object containing configuration for signing in via third party providers.</dd>
 
-<dt>keypair</dt>
-<dd>object containing paths to the server's <code>public</code> and <code>private</code> keys</dd>
+<dt>port</dt>
+<dd>OPTIONAL – An integer value representing the port the server will be bound, unless a `PORT` environment variable is provided. Defaults to `3000`.</dd>
 
 <dt>redis</dt>
-<dd>object containing Redis server <code>url</code> and <code>auth</code> parameters.</dd>
+<dd>REQUIRED – An object containing Redis server <code>url</code> and <code>auth</code> parameters.</dd>
+
+<dt>response_types_supported</dt>
+<dd>OPTIONAL – An array listing the OAuth 2.0 `response_type` values the server should support. Defaults to `["code", "id_token token"]`</dd>
+
+<dt>response_modes_supported</dt>
+<dd>TBI – An array listing the OAuth 2.0 `response_mode` values the server should support.</dd>
+
+<dt>grant_types_supported</dt>
+<dd>OPTIONAL – An array listing the OAuth 2.0 `grant_type` values the server should support. Defaults to `["authorization_code", "refresh_token"]`</dd>
+
+<dt>acr_values_supported</dt>
+<dd>TBI – An array listing the Authentication Context Class References the server supports.</dd>
+
+<dt>subject_types_supported</dt>
+<dd>OPTIONAL – An array listing the Subject Identifier types the server should support. Defaults to `["public"]`</dd>
+
+<dt>id_token_signing_alg_values_supported</dt>
+<dd>OPTIONAL – An array listing the JWS signing algorithms the server should support. Defaults to `["RS256"]`</dd>
+
+<dt></dt>
+<dd></dd>
 
 </dl>
 
@@ -42,10 +63,6 @@ Config files are named according to the NODE_ENV the server will run with. For <
             "https://www.googleapis.com/auth/userinfo.email"
           ]
         }
-      },
-      "keypair": {
-        "private": "./path/to/keys/private.pem",
-        "public": "./path/to/keys/public.pem"
       },
       "redis": {
         "url": "redis://HOST:PORT",
