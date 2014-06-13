@@ -15,34 +15,34 @@
 <dd>OPTIONAL – An object containing configuration for signing in via third party providers.</dd>
 
 <dt>port</dt>
-<dd>OPTIONAL – An integer value representing the port the server will be bound, unless a `PORT` environment variable is provided. Defaults to `3000`.</dd>
+<dd>OPTIONAL – An integer value representing the port the server will be bound, unless a <code>PORT</code> environment variable is provided. Defaults to <code>3000</code>.</dd>
 
 <dt>redis</dt>
 <dd>REQUIRED – An object containing Redis server <code>url</code> and <code>auth</code> parameters.</dd>
 
 <dt>response_types_supported</dt>
-<dd>OPTIONAL – An array listing the OAuth 2.0 `response_type` values the server should support. Defaults to `["code", "id_token token"]`</dd>
+<dd>OPTIONAL – An array listing the OAuth 2.0 <code>response_type</code> values the server should support. Defaults to <code>["code", "id_token token"]</code></dd>
 
 <dt>grant_types_supported</dt>
-<dd>OPTIONAL – An array listing the OAuth 2.0 `grant_type` values the server should support. Defaults to `["authorization_code", "refresh_token"]`</dd>
+<dd>OPTIONAL – An array listing the OAuth 2.0 <code>grant_type</code> values the server should support. Defaults to <code>["authorization_code", "refresh_token"]</code></dd>
 
 <dt>subject_types_supported</dt>
-<dd>OPTIONAL – An array listing the Subject Identifier types the server should support. Defaults to `["public"]`</dd>
+<dd>OPTIONAL – An array listing the Subject Identifier types the server should support. Defaults to <code>["public"]</code></dd>
 
 <dt>id_token_signing_alg_values_supported</dt>
-<dd>OPTIONAL – An array listing the JWS signing algorithms the server should support. Defaults to `["RS256"]`</dd>
+<dd>OPTIONAL – An array listing the JWS signing algorithms the server should support. Defaults to <code>["RS256"]</code></dd>
 
 <dt>token_endpoint_auth_methods_supported</dt>
-<dd>OPTIONAL – An array listing Client Authentication methods supported by the token endpoint. Defaults to `["client_secret_basic", "client_secret_post"]`</dd>
+<dd>OPTIONAL – An array listing Client Authentication methods supported by the token endpoint. Defaults to <code>["client_secret_basic", "client_secret_post"]</code></dd>
 
 <dt>claim_types_supported</dt>
-<dd>OPTIONAL – An array listing Claim Types the server should support. Defaults to `["normal"]`.</dd>
+<dd>OPTIONAL – An array listing Claim Types the server should support. Defaults to <code>["normal"]</code>.</dd>
 
 <dt>claims_supported</dt>
-<dd>OPTIONAL – An array listing Claim Names of the claims the server may be able to provide values for. Defaults to `["iss", "sub", "aud", "acr", "name", "given_name", "family_name", "middle_name", "nickname", "preferred_username", "profile", "picture", "website", "email", "email_verified", "zoneinfo", "locale", "joined_at", "updated_at"]`</dd>
+<dd>OPTIONAL – An array listing Claim Names of the claims the server may be able to provide values for. Defaults to <code>["iss", "sub", "aud", "acr", "name", "given_name", "family_name", "middle_name", "nickname", "preferred_username", "profile", "picture", "website", "email", "email_verified", "zoneinfo", "locale", "joined_at", "updated_at"]</code></dd>
 
 <dt>service_documentation</dt>
-<dd>URL of developer documentation for this server. Defaults to `https://github.com/christiansmith/anvil-connect/wiki`</dd>
+<dd>URL of developer documentation for this server. Defaults to <code>https://github.com/christiansmith/anvil-connect/wiki</code></dd>
 
 <dt></dt>
 <dd></dd>
