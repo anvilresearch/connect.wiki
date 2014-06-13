@@ -103,6 +103,7 @@ Distributed Role-Based Access Control
 #### Attribute Based Access Control
 
 * **NIST** [Guide to Attribute Based Access Control (ABAC) Definition and Considerations](http://nvlpubs.nist.gov/nistpubs/specialpublications/NIST.sp.800-162.pdf) (pdf)
+* **Wikipedia** [XACML](http://en.wikipedia.org/wiki/XACML)
 
 #### Known Third-Party Security Bugs & Vulnerabilities
 
