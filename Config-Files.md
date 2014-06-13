@@ -5,20 +5,20 @@
 <dt>issuer</dt>
 <dd>REQUIRED – fully qualified base uri of the authorization server; e.g., <code>https://accounts.anvil.io</code></dd>
 
+<dt>redis</dt>
+<dd>REQUIRED – An object containing Redis server <code>url</code> and <code>auth</code> parameters.</dd>
+
 <dt>client_registration</dt>
-<dd>type of client registration permitted by the server. This parameter can be set to <code>dynamic</code>, <code>token</code>, or <code>scoped</code>. It defaults to <code>scoped</code>.
+<dd>OPTIONAL – type of client registration permitted by the server. This parameter can be set to <code>dynamic</code>, <code>token</code>, or <code>scoped</code>. It defaults to <code>scoped</code>.
 
 <dt>trusted_registration_scope</dt>
-<dd>scope required to register a trusted client (defaults to <code>realm</code>)</dd>
+<dd>OPTIONAL – scope required to register a trusted client (defaults to <code>realm</code>)</dd>
 
 <dt>providers</dt>
 <dd>OPTIONAL – An object containing configuration for signing in via third party providers.</dd>
 
 <dt>port</dt>
 <dd>OPTIONAL – An integer value representing the port the server will be bound, unless a <code>PORT</code> environment variable is provided. Defaults to <code>3000</code>.</dd>
-
-<dt>redis</dt>
-<dd>REQUIRED – An object containing Redis server <code>url</code> and <code>auth</code> parameters.</dd>
 
 <dt>response_types_supported</dt>
 <dd>OPTIONAL – An array listing the OAuth 2.0 <code>response_type</code> values the server should support. Defaults to <code>["code", "id_token token"]</code></dd>
@@ -42,7 +42,7 @@
 <dd>OPTIONAL – An array listing Claim Names of the claims the server may be able to provide values for. Defaults to <code>["iss", "sub", "aud", "acr", "name", "given_name", "family_name", "middle_name", "nickname", "preferred_username", "profile", "picture", "website", "email", "email_verified", "zoneinfo", "locale", "joined_at", "updated_at"]</code></dd>
 
 <dt>service_documentation</dt>
-<dd>URL of developer documentation for this server. Defaults to <code>https://github.com/christiansmith/anvil-connect/wiki</code></dd>
+<dd>OPTIONAL – URL of developer documentation for this server. Defaults to <code>https://github.com/christiansmith/anvil-connect/wiki</code></dd>
 
 <dt></dt>
 <dd></dd>
