@@ -23,14 +23,8 @@
 <dt>response_types_supported</dt>
 <dd>OPTIONAL – An array listing the OAuth 2.0 `response_type` values the server should support. Defaults to `["code", "id_token token"]`</dd>
 
-<dt>response_modes_supported</dt>
-<dd>TBI – An array listing the OAuth 2.0 `response_mode` values the server should support.</dd>
-
 <dt>grant_types_supported</dt>
 <dd>OPTIONAL – An array listing the OAuth 2.0 `grant_type` values the server should support. Defaults to `["authorization_code", "refresh_token"]`</dd>
-
-<dt>acr_values_supported</dt>
-<dd>TBI – An array listing the Authentication Context Class References the server supports.</dd>
 
 <dt>subject_types_supported</dt>
 <dd>OPTIONAL – An array listing the Subject Identifier types the server should support. Defaults to `["public"]`</dd>
@@ -38,9 +32,35 @@
 <dt>id_token_signing_alg_values_supported</dt>
 <dd>OPTIONAL – An array listing the JWS signing algorithms the server should support. Defaults to `["RS256"]`</dd>
 
+<dt>token_endpoint_auth_methods_supported</dt>
+<dd>OPTIONAL – An array listing Client Authentication methods supported by the token endpoint. Defaults to `["client_secret_basic", "client_secret_post"]`</dd>
+
+<dt>claim_types_supported</dt>
+<dd>OPTIONAL – An array listing Claim Types the server should support. Defaults to `["normal"]`.</dd>
+
+<dt>claims_supported</dt>
+<dd>OPTIONAL – An array listing Claim Names of the claims the server may be able to provide values for. Defaults to `["iss", "sub", "aud", "acr", "name", "given_name", "family_name", "middle_name", "nickname", "preferred_username", "profile", "picture", "website", "email", "email_verified", "zoneinfo", "locale", "joined_at", "updated_at"]`</dd>
+
+<dt>service_documentation</dt>
+<dd>URL of developer documentation for this server. Defaults to `https://github.com/christiansmith/anvil-connect/wiki`</dd>
+
 <dt></dt>
 <dd></dd>
 
+<dt></dt>
+<dd></dd>
+
+<dt></dt>
+<dd></dd>
+
+<dt></dt>
+<dd></dd>
+
+<dt></dt>
+<dd></dd>
+
+<dt></dt>
+<dd></dd>
 </dl>
 
 ### Environments
