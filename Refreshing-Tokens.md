@@ -2,7 +2,7 @@
 
     POST /token HTTP/1.1
     Host: your.authorization.server
-    Authorization: Bearer eyJ***iJ9.eyJ***5fQ.WDd***HlB
+    Authorization: Basic BASE64(CLIENT_ID:CLIENT_SECRET)
 
     grant_type=refresh_token&refresh_token=c3ff946217a5c3c76682
 
