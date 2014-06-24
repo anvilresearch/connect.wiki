@@ -163,9 +163,10 @@ $ nv uri
 
 ### Client Libraries
 
-* Node.js
-  * [Passport OpenID Connect](https://github.com/jaredhanson/passport-openidconnect) | [Example](https://gist.github.com/christiansmith/7f5a9e5ed24750233e1e)
-  * [Anvil Connect Nodejs](https://github.com/christiansmith/anvil-connect-nodejs)
+* JavaScript 
+  * [AngularJS](https://github.com/christiansmith/anvil-connect-js)
+  * [Node.js](https://github.com/christiansmith/anvil-connect-nodejs)
+  * [Passport](https://github.com/jaredhanson/passport-openidconnect) | [Example](https://gist.github.com/christiansmith/7f5a9e5ed24750233e1e)
 
 ### Contribute
 
