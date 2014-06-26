@@ -164,9 +164,9 @@ $ nv uri
 ### Client Libraries
 
 * JavaScript 
-  * [AngularJS](https://github.com/christiansmith/anvil-connect-js) | [**Example**](https://github.com/christiansmith/anvil-connect-angularjs-example)
-  * [Node.js](https://github.com/christiansmith/anvil-connect-nodejs) | [**Example**](https://github.com/christiansmith/anvil-connect-nodejs-api-example)
-  * [Passport](https://github.com/jaredhanson/passport-openidconnect) | [**Example**](https://gist.github.com/christiansmith/7f5a9e5ed24750233e1e)
+  * [AngularJS](https://github.com/christiansmith/anvil-connect-js) | [**<sup>Example</sup>**](https://github.com/christiansmith/anvil-connect-angularjs-example)
+  * [Node.js](https://github.com/christiansmith/anvil-connect-nodejs) | [**<sup>Example</sup>**](https://github.com/christiansmith/anvil-connect-nodejs-api-example)
+  * [Passport](https://github.com/jaredhanson/passport-openidconnect) | [**<sup>Example</sup>**](https://gist.github.com/christiansmith/7f5a9e5ed24750233e1e)
 
 ### Contribute
 
