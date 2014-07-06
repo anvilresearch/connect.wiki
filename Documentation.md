@@ -163,9 +163,17 @@ $ nv uri
 
 ### Client Libraries
 
+Hypothetically, any compliant OpenID Connect client library should work with Anvil Connect. If you can't find one for your language or framework, you can fall back on the HTTP API. Over time we would like to provide official client libraries for as many environments as possible. If you've verified or written a library and want to see it listed here, please email `smith at anvil dot io`.
+
+#### Officially supported libraries
+
 * JavaScript 
   * [AngularJS](https://github.com/christiansmith/anvil-connect-js) | [**<sup>Example</sup>**](https://github.com/christiansmith/anvil-connect-angularjs-example)
   * [Node.js](https://github.com/christiansmith/anvil-connect-nodejs) | [**<sup>Example</sup>**](https://github.com/christiansmith/anvil-connect-nodejs-api-example)
+
+#### Interoperable libraries
+
+* JavaScript
   * [Passport](https://github.com/jaredhanson/passport-openidconnect) | [**<sup>Example</sup>**](https://gist.github.com/christiansmith/7f5a9e5ed24750233e1e)
 
 ### Contribute
