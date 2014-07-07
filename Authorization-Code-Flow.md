@@ -118,7 +118,7 @@ Clients exchanging authorization codes for security tokens at the `/token` endpo
     POST /token HTTP/1.1
     Host: your.authorization.server
     Content-Type: application/x-www-form-urlencoded
-    Authorization: Bearer eyJ***iJ9.eyJ***1fQ.aFh***0Jn
+    Authorization: Basic BASE64(CLIENT_ID:CLIENT_SECRET)
 
     grant_type=authorization_code
     &code=SplxlOBeZQQYbYS6WxSbIA
