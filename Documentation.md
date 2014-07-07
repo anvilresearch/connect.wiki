@@ -9,7 +9,7 @@ $ npm install -g anvil-connect
 Run the following command in an empty directory.
 
 ```bash
-$ nv init deployment
+$ nv init
 ```
 
 This will create a deployment repository that looks something like this:
@@ -45,13 +45,13 @@ $ npm install
 Edit the config file for the environment you're preparing (development or production). To initialize your development database, run:
 
 ```bash
-$ nv init db
+$ nv migrate
 ```
 
 To initialize a production database, run:
 
 ```bash
-$ NODE_ENV=production nv init db
+$ NODE_ENV=production nv migrate
 ```
 
 This will create default clients, roles, scopes and permissions necessary to operate the authorization server.
