@@ -32,3 +32,11 @@ Users can gain permissions through role assignment. Anvil Connect defines two st
   * client
 
 
+#### Defining New Roles and Scopes using the CLI
+
+```bash
+$ nv add role '{ "name": "editor" }'
+$ nv add scope '{ "name": "blog", "description": "Read and write blog posts" }'
+$ nv permit editor blog
+$ nv assign john@example.com editor
+```
