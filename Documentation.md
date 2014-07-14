@@ -4,7 +4,7 @@
 $ npm install -g anvil-connect
 ```
 
-### Generate a Deployment Respository
+### Generate a Deployment Repository
 
 Run the following command in an empty directory.
 
