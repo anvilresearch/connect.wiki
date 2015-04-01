@@ -112,3 +112,4 @@ Timothy R. Weil, Coalfire
 * [OAuth Security Cheatsheet](http://www.oauthsecurity.com/)
 * [Heartbleed](http://heartbleed.com/)
 * [Covert Redirect](http://tetraph.com/covert_redirect/oauth2_openid_covert_redirect.html) | [HN Discussion](https://news.ycombinator.com/item?id=7685677)
+* [Critical vulnerabilities in JSON Web Token libraries](https://auth0.com/blog/2015/03/31/critical-vulnerabilities-in-json-web-token-libraries/)
