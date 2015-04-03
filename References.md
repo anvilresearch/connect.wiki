@@ -34,6 +34,11 @@
 * [Assertion Framework for OAuth 2.0 Client Authentication and Authorization Grants](http://tools.ietf.org/html/draft-ietf-oauth-assertions-15)
 * [JSON Web Token (JWT) Profile for OAuth 2.0 Client Authentication and Authorization Grants](http://tools.ietf.org/html/draft-ietf-oauth-jwt-bearer-08)
 
+### Browser State
+
+* **RFC 6265** [HTTP State Management Mechanism](http://tools.ietf.org/html/rfc6265)
+
+
 ### Claims-Based Identity and Access Control
 
 * [Claims-based identity (Wikipedia)](http://en.wikipedia.org/wiki/Claims-based_identity)
