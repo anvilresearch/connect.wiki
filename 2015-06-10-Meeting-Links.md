@@ -15,3 +15,9 @@ http://openid.net/connect/
 http://openid.net/specs/openid-connect-core-1_0.html#StandardClaims
 
 https://github.com/anvilresearch/connect/wiki
+
+https://github.com/bnb/io.js/blob/v1.x/GOVERNANCE.md
+
+https://github.com/bnb/io.js/blob/v1.x/COLLABORATOR_GUIDE.md
+
+https://github.com/bnb/io.js/blob/v1.x/CONTRIBUTING.md
