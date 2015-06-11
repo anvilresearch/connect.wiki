@@ -1,1 +1,1 @@
-https://github.com/anvilresearch/connect/wiki/2015---06---2015---Meeting-Links
+[2015-06-10](https://github.com/anvilresearch/connect/wiki/2015-06-10-Meeting-Links)
