@@ -1,6 +1,7 @@
 ### OpenID Connect
 
 * [OpenID Connect](http://openid.net/connect/)
+* [OpenID Connect 1.0 Official Working Repository](http://openid.bitbucket.org/)
 * [OpenID Connect Core 1.0](http://openid.net/specs/openid-connect-core-1_0.html)
 * [OpenID Connect Discovery 1.0](http://openid.net/specs/openid-connect-discovery-1_0.html)
 * [OpenID Connect Dynamic Client Registration 1.0](http://openid.net/specs/openid-connect-registration-1_0.html)
